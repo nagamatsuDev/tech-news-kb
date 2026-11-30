@@ -6,6 +6,7 @@
  *   vulnkb:v1:deps      { files[], deps[] }                      読み込んだ依存ファイルの解析結果
  *   vulnkb:v1:depHits   { [uuid]: firstMatchedAt }               一度でも依存に該当したもの
  *   vulnkb:v1:osvCache  { at, key, items[] }                     OSV の照合結果（1 日キャッシュ）
+ *   vulnkb:v1:order     { [uuid]: { status, after, at } }         手で置いたカードの位置（after の直後。null は列の先頭）
  *
  * 同じドメイン（*.github.io）の他のページからも読み書きできるため、
  * 読み込み時に必ず形式を検証し、壊れていても動くようにする。
@@ -42,6 +43,7 @@ const KEY = {
   deps: "vulnkb:v1:deps",
   depHits: "vulnkb:v1:depHits",
   osvCache: "vulnkb:v1:osvCache",
+  order: "vulnkb:v1:order",
 } as const;
 
 /** テスト用に差し替えられるストレージ */
@@ -212,7 +214,7 @@ export const saveOsvCache = (key: string, items: unknown[]) => write(KEY.osvCach
 
 export function exportAll(): string {
   return JSON.stringify(
-    { app: "vulnkb", version: 1, exportedAt: new Date().toISOString(), status: loadStatuses(), settings: loadSettings(), deps: loadDeps(), depHits: loadDepHits() },
+    { app: "vulnkb", version: 1, exportedAt: new Date().toISOString(), status: loadStatuses(), settings: loadSettings(), deps: loadDeps(), depHits: loadDepHits(), order: loadOrder() },
     null,
     2,
   );
@@ -230,7 +232,40 @@ export function importAll(json: string): { statuses: number } {
     for (const [k, v] of Object.entries(raw.depHits)) if (ID_PATTERNS.uuid.test(k) && isIso(v)) hits[k] = v;
     write(KEY.depHits, hits);
   }
+  if (isObj(raw.order)) saveOrder({ ...loadOrder(), ...validateOrder(raw.order) });
   return { statuses: Object.keys(status).length };
+}
+
+// ---------------- order（手で置いたカードの位置） ----------------
+
+export interface OrderEntry {
+  /** 置いたときの列。今の列と違えば無視する */
+  status: Status;
+  /** この uuid のカードの直後に置く。null は列の先頭 */
+  after: string | null;
+  /** 置いた日時（古い順に並べ直すのに使う） */
+  at: string;
+}
+
+const MAX_ORDER_ENTRIES = 5000;
+
+export function validateOrder(raw: unknown): Record<string, OrderEntry> {
+  const out: Record<string, OrderEntry> = {};
+  if (!isObj(raw)) return out;
+  for (const [uuid, e] of Object.entries(raw)) {
+    if (!ID_PATTERNS.uuid.test(uuid) || !isObj(e) || !STATUSES.includes(e.status as Status)) continue;
+    const after = e.after === null ? null : typeof e.after === "string" && ID_PATTERNS.uuid.test(e.after) ? e.after : undefined;
+    if (after === undefined || after === uuid) continue;
+    out[uuid] = { status: e.status as Status, after, at: isIso(e.at) ? e.at : new Date(0).toISOString() };
+  }
+  return out;
+}
+export const loadOrder = () => validateOrder(read(KEY.order));
+
+/** 置いた位置を保存する。古いものから捨てて件数を抑える */
+export function saveOrder(order: Record<string, OrderEntry>) {
+  const entries = Object.entries(validateOrder(order)).sort((a, b) => b[1].at.localeCompare(a[1].at)).slice(0, MAX_ORDER_ENTRIES);
+  write(KEY.order, Object.fromEntries(entries));
 }
 
 // ---------------- past snapshots ----------------

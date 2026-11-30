@@ -10,17 +10,20 @@ import { safeUrl } from "../../../../src/shared/sanitize.js";
 import { indexDeps, matchVuln, type MatchInput, type MatchResult } from "./match.js";
 import { queryPast, type PastItem } from "./osv.js";
 import { createCopyButton } from "./copy.js";
+import { arrangeColumn } from "./order.js";
 import { ChipSearch, createTag, matchesChips, syncTags, type Searchable, type TagKind } from "./chip-search.js";
 import {
   STATUSES,
   STATUS_LABEL,
   loadDepHits,
   loadDeps,
+  loadOrder,
   loadSettings,
   loadSnapshots,
   loadStatuses,
   migrateStatuses,
   recordDepHits,
+  saveOrder,
   saveSnapshots,
   setStatus,
   type Status,
@@ -159,11 +162,15 @@ function compareCards(a: HTMLElement, b: HTMLElement): number {
 }
 
 function sortColumns() {
+  const order = loadOrder();
   for (const s of STATUSES) {
     const col = column(s);
     if (!col) continue;
     const list = [...col.querySelectorAll<HTMLElement>(".vuln-card")];
-    const sorted = [...list].sort(compareCards);
+    // 自動の並び順に、手で置いた位置を重ねる（order.ts）
+    const auto = [...list].sort(compareCards);
+    const byUuid = new Map(list.map((c) => [c.dataset.uuid!, c]));
+    const sorted = arrangeColumn(auto.map((c) => c.dataset.uuid!), order, s).map((u) => byUuid.get(u)!);
     // 並びが変わらなければ DOM を触らない（全カードの付け直しは再レイアウトが重い）
     if (sorted.every((c, i) => c === list[i])) continue;
     col.append(...sorted);
@@ -207,32 +214,66 @@ function updateDepsFilter(hasDeps: boolean, shown: number) {
   if (count) count.textContent = `（${shown} 件）`;
 }
 
+/** 直前のカード（無ければ null） */
+function prevCard(card: HTMLElement): HTMLElement | null {
+  let el = card.previousElementSibling;
+  while (el && !el.classList.contains("vuln-card")) el = el.previousElementSibling;
+  return el as HTMLElement | null;
+}
+
 /**
  * 1 枚だけ列を移す。照合結果は列に関係しないので、全カードの照合・並べ替えはやり直さない
  * （以前は evaluate() で全件をやり直していて、1 回の移動に 0.5 秒以上かかっていた）
+ *
+ * @param before この前に入れる（null は列の最後、"top" は列の先頭）。置いた位置は保存して、再読み込みしても残す
  */
-function move(card: HTMLElement, status: Status) {
-  setStatus(card.dataset.uuid!, status);
+function move(card: HTMLElement, status: Status, before: HTMLElement | null | "top") {
   const col = column(status);
   if (!col) return;
+  const uuid = card.dataset.uuid!;
+  const order = loadOrder();
+
+  // このカードの直後に置いていたカードは、このカードの直前（無ければ列の先頭）の直後に付け替える
+  const oldStatus = (card.closest<HTMLElement>("[data-column]")?.dataset.column ?? "todo") as Status;
+  const oldPrev = prevCard(card)?.dataset.uuid ?? null;
+  for (const e of Object.values(order)) if (e.after === uuid && e.status === oldStatus) e.after = oldPrev;
+
+  setStatus(uuid, status);
   card.querySelector<HTMLSelectElement>(".status-select")!.value = status;
   const hits = loadDepHits();
-  const gone = Boolean(hits[card.dataset.uuid!]) && Number(card.dataset.level) < 3 && status !== "done";
+  const gone = Boolean(hits[uuid]) && Number(card.dataset.level) < 3 && status !== "done";
   card.querySelector(".gone-badge")?.classList.toggle("hidden", !gone);
-  // 並び順の位置に差し込む
-  const others = [...col.querySelectorAll<HTMLElement>(".vuln-card")].filter((c) => c !== card);
-  const before = others.find((c) => compareCards(card, c) < 0);
-  if (before) col.insertBefore(card, before);
-  else col.appendChild(card);
+
+  if (before === "top") col.insertBefore(card, col.querySelector(".vuln-card"));
+  else if (before && before !== card) col.insertBefore(card, before);
+  else if (!before) col.appendChild(card);
+  order[uuid] = { status, after: prevCard(card)?.dataset.uuid ?? null, at: new Date().toISOString() };
+  saveOrder(order);
   updateColumnCounts();
 }
+
+/** ドラッグ中の位置（clientY）に入れるときの「この前に入れる」カード。null は列の最後 */
+function dropTarget(col: HTMLElement, y: number, dragging: HTMLElement | undefined): HTMLElement | null {
+  for (const c of col.querySelectorAll<HTMLElement>(".vuln-card:not(.hidden)")) {
+    if (c === dragging) continue;
+    const r = c.getBoundingClientRect();
+    if (y < r.top + r.height / 2) return c;
+  }
+  return null;
+}
+
+/** 入る位置を示す線（1 本だけ使い回す） */
+const dropLine = document.createElement("div");
+dropLine.className = "drop-line pointer-events-none -my-1 h-1 rounded-full bg-brand-500";
+
 
 function initBoard() {
   document.addEventListener("change", (e) => {
     const sel = e.target as HTMLElement;
     if (sel instanceof HTMLSelectElement && sel.classList.contains("status-select")) {
       const card = sel.closest<HTMLElement>(".vuln-card");
-      if (card && STATUSES.includes(sel.value as Status)) move(card, sel.value as Status);
+      // 選択肢で移したときは、移動先の列の先頭に入れる
+      if (card && STATUSES.includes(sel.value as Status)) move(card, sel.value as Status, "top");
     }
   });
 
@@ -251,8 +292,10 @@ function initBoard() {
     if (grabbed) grabbed.draggable = false;
     grabbed = undefined;
   });
+  let dragging: HTMLElement | undefined;
   document.addEventListener("dragstart", (e) => {
     const card = (e.target as HTMLElement).closest?.<HTMLElement>(".vuln-card");
+    dragging = card ?? undefined;
     if (card && e.dataTransfer) {
       e.dataTransfer.setData("text/plain", card.dataset.uuid!);
       e.dataTransfer.effectAllowed = "move";
@@ -263,21 +306,35 @@ function initBoard() {
     const card = e.target as HTMLElement;
     card.classList?.remove("opacity-50");
     if (card.classList?.contains("vuln-card")) card.draggable = false;
+    dragging = undefined;
+    dropLine.remove();
+    document.querySelectorAll("[data-column]").forEach((c) => c.classList.remove("bg-brand-50"));
   });
   for (const s of STATUSES) {
     const col = document.querySelector<HTMLElement>(`[data-column="${s}"]`);
     if (!col) continue;
+    const body = col.querySelector<HTMLElement>(".column-body");
+    if (!body) continue;
     col.addEventListener("dragover", (e) => {
       e.preventDefault();
       col.classList.add("bg-brand-50");
+      // 離すと入る位置に線を出す
+      const before = dropTarget(body, e.clientY, dragging);
+      if (dropLine.parentElement !== body || dropLine.nextElementSibling !== before) body.insertBefore(dropLine, before);
     });
-    col.addEventListener("dragleave", () => col.classList.remove("bg-brand-50"));
+    col.addEventListener("dragleave", (e) => {
+      if (col.contains(e.relatedTarget as Node | null)) return; // 列の中で子要素をまたいだだけ
+      col.classList.remove("bg-brand-50");
+      if (dropLine.parentElement === body) dropLine.remove();
+    });
     col.addEventListener("drop", (e) => {
       e.preventDefault();
       col.classList.remove("bg-brand-50");
+      dropLine.remove();
       const uuid = e.dataTransfer?.getData("text/plain");
       const card = cards().find((c) => c.dataset.uuid === uuid);
-      if (card) move(card, s);
+      // 離した位置にそのまま入れる
+      if (card) move(card, s, dropTarget(body, e.clientY, card));
     });
   }
 

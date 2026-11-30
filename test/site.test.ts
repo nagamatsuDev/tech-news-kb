@@ -18,6 +18,8 @@ import {
 } from "../site/src/lib/client/storage.js";
 import { indexDeps, matchVuln } from "../site/src/lib/client/match.js";
 import { classifyToken, matchesChips, tokenize } from "../site/src/lib/client/chip-search.js";
+import { arrangeColumn } from "../site/src/lib/client/order.js";
+import { validateOrder } from "../site/src/lib/client/storage.js";
 import { manifestType } from "../site/src/lib/client/manifest-type.js";
 import { uuidV5 } from "../src/shared/uuid.js";
 
@@ -178,4 +180,49 @@ test("依存ファイル名の判定", () => {
   assert.equal(manifestType("package.json"), "package.json");
   assert.equal(manifestType("requirements-dev.txt"), "requirements.txt");
   assert.equal(manifestType("photo.png"), undefined);
+});
+
+test("並び順: 手で置いた位置と自動の並び順", () => {
+  const u = (n: number) => `00000000-0000-4000-8000-${String(n).padStart(12, "0")}`;
+  const [a, b, c, d, e] = [1, 2, 3, 4, 5].map(u);
+  const at = (n: number) => new Date(2026, 0, n).toISOString();
+  const auto = [a, b, c, d]; // 自動の並び順
+
+  // 何も置いていなければ自動の並び順
+  assert.deepEqual(arrangeColumn(auto, {}, "todo"), auto);
+  // d を a の直後に置いた
+  assert.deepEqual(arrangeColumn(auto, { [d]: { status: "todo", after: a, at: at(1) } }, "todo"), [a, d, b, c]);
+  // c を列の先頭に置いた
+  assert.deepEqual(arrangeColumn(auto, { [c]: { status: "todo", after: null, at: at(1) } }, "todo"), [c, a, b, d]);
+  // 置いたカードの直後に置いたカード（d → a の後、b → d の後）
+  assert.deepEqual(
+    arrangeColumn(auto, { [b]: { status: "todo", after: d, at: at(1) }, [d]: { status: "todo", after: a, at: at(2) } }, "todo"),
+    [a, d, b, c],
+  );
+  // 別の列で置いた記録は無視する
+  assert.deepEqual(arrangeColumn(auto, { [d]: { status: "doing", after: a, at: at(1) } }, "todo"), auto);
+  // 直後のカードがこの列に無い → 自動の並び順の位置
+  assert.deepEqual(arrangeColumn(auto, { [b]: { status: "todo", after: e, at: at(1) } }, "todo"), auto);
+  // 後から増えたカード（e）は自動の並び順の位置。置いたカードはそのまま
+  assert.deepEqual(arrangeColumn([a, e, b, c, d], { [d]: { status: "todo", after: a, at: at(1) } }, "todo"), [a, d, e, b, c]);
+  // 互いを指す壊れたデータでも落ちない
+  assert.equal(
+    arrangeColumn(auto, { [a]: { status: "todo", after: b, at: at(1) }, [b]: { status: "todo", after: a, at: at(2) } }, "todo").length,
+    4,
+  );
+});
+
+test("並び順の保存データの検証", () => {
+  const ok = "00000000-0000-4000-8000-000000000001";
+  const other = "00000000-0000-4000-8000-000000000002";
+  const v = validateOrder({
+    [ok]: { status: "doing", after: other, at: "2026-01-01T00:00:00Z" },
+    [other]: { status: "todo", after: null },
+    "not-a-uuid": { status: "todo", after: null },
+    "00000000-0000-4000-8000-000000000003": { status: "bad", after: null },
+    "00000000-0000-4000-8000-000000000004": { status: "todo", after: "x\"]" },
+    "00000000-0000-4000-8000-000000000005": { status: "todo", after: "00000000-0000-4000-8000-000000000005" },
+  });
+  assert.deepEqual(Object.keys(v).sort(), [ok, other].sort());
+  assert.equal(v[other].after, null);
 });
