@@ -17,6 +17,7 @@ import {
   validateStatusMap,
 } from "../site/src/lib/client/storage.js";
 import { indexDeps, matchVuln } from "../site/src/lib/client/match.js";
+import { classifyToken, matchesChips, tokenize } from "../site/src/lib/client/chip-search.js";
 import { manifestType } from "../site/src/lib/client/manifest-type.js";
 import { uuidV5 } from "../src/shared/uuid.js";
 
@@ -122,30 +123,54 @@ test("照合: 依存 > 製品・言語 > OS", () => {
   assert.equal(matchVuln({ ...base, title: "a (b" }, { ...settings, products: ["(b"] }, deps).level, 2);
 });
 
-test("照合: 言語だけの一致で依存ファイルに無いもの（languageOnly）", () => {
-  // package-lock.json（npm）だけ読み込んだ状態
-  const deps = indexDeps([{ ecosystem: "npm", name: "next", version: "15.1.0", approximate: false, dev: false, manifest: "package-lock.json" }]);
-  const settings = { os: [], languages: ["JavaScript/TypeScript", "Python"], products: ["nginx"] };
+test("照合: 依存ファイルにある対象パッケージ（depNames）", () => {
+  const deps = indexDeps([
+    { ecosystem: "npm", name: "next", version: "15.1.0", approximate: false, dev: false, manifest: "package-lock.json" },
+    // package.json の "*" など、バージョンの記載が無い依存
+    { ecosystem: "npm", name: "lodash", version: "", approximate: true, dev: false, manifest: "package.json" },
+  ]);
+  const settings = { os: [], languages: ["JavaScript/TypeScript"], products: ["nginx"] };
   const base = { os: [], languages: [] as string[], products: [], title: "", packages: [] as any[] };
-  const js = { ...base, languages: ["JavaScript/TypeScript"] };
 
-  // 対象パッケージが依存に無い → 隠す対象
-  const other = matchVuln({ ...js, packages: [{ ecosystem: "npm", name: "lodash", vulnerableRange: "< 4.17.21" }] }, settings, deps);
-  assert.equal(other.level, 2);
-  assert.equal(other.languageOnly, true);
-  // パッケージ情報が無い（NVD のみ）ものも、依存で確かめられないので隠す対象
-  assert.equal(matchVuln(js, settings, deps).languageOnly, true);
+  // 影響範囲内 → 表示
+  assert.deepEqual(matchVuln({ ...base, packages: [{ ecosystem: "npm", name: "next", vulnerableRange: "< 15.2.3" }] }, settings, deps).depNames, ["next"]);
+  // 範囲外と判定できた → 表示しない
+  assert.deepEqual(matchVuln({ ...base, packages: [{ ecosystem: "npm", name: "next", vulnerableRange: "< 15.0.0" }] }, settings, deps).depNames, []);
+  // 範囲が読めない → 表示
+  const unreadable = matchVuln({ ...base, packages: [{ ecosystem: "npm", name: "next", vulnerableRange: "15.x only" }] }, settings, deps);
+  assert.deepEqual(unreadable.depNames, ["next"]);
+  assert.equal(unreadable.level, 2);
+  // 依存側にバージョンの記載が無い → 表示（名前一致・要確認）
+  const noVersion = matchVuln({ ...base, packages: [{ ecosystem: "npm", name: "lodash", vulnerableRange: "< 4.17.21" }] }, settings, deps);
+  assert.deepEqual(noVersion.depNames, ["lodash"]);
+  assert.equal(noVersion.level, 2);
+  assert.match(noVersion.reasons[0], /バージョン不明/);
+  // 言語・製品だけの一致 → 依存には無い
+  assert.deepEqual(matchVuln({ ...base, languages: ["JavaScript/TypeScript"], title: "nginx" }, settings, deps).depNames, []);
+});
 
-  // 依存にある（修正済みバージョンでも）→ 隠さない
-  assert.equal(matchVuln({ ...js, packages: [{ ecosystem: "npm", name: "next", vulnerableRange: "< 15.0.0" }] }, settings, deps).languageOnly, false);
-  // 依存に該当 → 隠さない
-  assert.equal(matchVuln({ ...js, packages: [{ ecosystem: "npm", name: "next", vulnerableRange: "< 15.2.3" }] }, settings, deps).languageOnly, false);
-  // 製品名でも一致 → 隠さない
-  assert.equal(matchVuln({ ...js, title: "nginx module for node" }, settings, deps).languageOnly, false);
-  // Python の依存ファイルは読み込んでいない → 確かめられないので隠さない
-  assert.equal(matchVuln({ ...base, languages: ["Python"] }, settings, deps).languageOnly, false);
-  // 依存ファイルを何も読み込んでいない → 隠さない
-  assert.equal(matchVuln(js, settings, indexDeps([])).languageOnly, false);
+test("検索欄: ラベルの種類と判定", () => {
+  const card = { ids: ["cve-2024-38063", "ghsa-jf85-cpcp-j695"], packages: ["react-dom"], text: "cve-2024-38063 ghsa-jf85-cpcp-j695 xss in react-dom react-dom" };
+  // 手入力の CVE / GHSA は完全一致（途中まででは当たらない）
+  assert.deepEqual(classifyToken("CVE-2024-38063"), { kind: "id", value: "cve-2024-38063", label: "CVE-2024-38063" });
+  assert.equal(matchesChips(tokenize("CVE-2024-38063"), card), true);
+  assert.equal(matchesChips(tokenize("CVE-2024-3806"), card), false);
+  assert.equal(matchesChips(tokenize("GHSA-jf85-cpcp-j695"), card), true);
+  // 手入力のそれ以外は部分一致
+  assert.equal(matchesChips(tokenize("xss"), card), true);
+  assert.equal(matchesChips(tokenize("react"), card), true);
+  // ラベルから追加したパッケージは完全一致
+  assert.equal(matchesChips([{ kind: "pkg", value: "react" }], card), false);
+  assert.equal(matchesChips([{ kind: "pkg", value: "react-dom" }], card), true);
+  // ラベルどうしは OR、ラベルが無ければすべて通す
+  assert.equal(matchesChips([{ kind: "pkg", value: "react" }, { kind: "pkg", value: "react-dom" }], card), true);
+  assert.equal(matchesChips([], card), true);
+  // OS・言語のタグは完全一致
+  const tagged = { ...card, os: ["linux"], languages: ["javascript/typescript"] };
+  assert.equal(matchesChips([{ kind: "os", value: "linux" }], tagged), true);
+  assert.equal(matchesChips([{ kind: "lang", value: "javascript/typescript" }], tagged), true);
+  assert.equal(matchesChips([{ kind: "lang", value: "javascript" }], tagged), false);
+  assert.equal(matchesChips([{ kind: "os", value: "linux" }], card), false);
 });
 
 test("依存ファイル名の判定", () => {

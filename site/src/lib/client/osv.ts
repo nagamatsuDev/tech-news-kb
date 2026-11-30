@@ -94,6 +94,8 @@ export async function queryPast(deps: Dependency[], idToUuid: Record<string, str
     const cached = loadOsvCache<PastItem>(key);
     if (cached) return cached;
   }
+  // バージョンの記載が無い依存は送らない（OSV はパッケージの全期間の脆弱性を返してしまう）
+  deps = deps.filter((d) => d.version);
   if (deps.length === 0) return [];
 
   const idsPerDep: string[][] = [];

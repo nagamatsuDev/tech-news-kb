@@ -65,13 +65,36 @@ test("package-lock.json v3", () => {
 test("package.json（範囲から推定）", () => {
   const deps = parseManifest(
     "package.json",
-    JSON.stringify({ dependencies: { "fast-xml-parser": "^4.3.6", x: "workspace:*" }, devDependencies: { tsx: "~4.7" } }),
+    JSON.stringify({
+      dependencies: { "fast-xml-parser": "^4.3.6", x: "workspace:*", lodash: "*", y: "git+ssh://git@github.com/a/b.git", z: "https://example.com/z.tgz" },
+      devDependencies: { tsx: "~4.7", vitest: "latest" },
+    }),
   );
   assert.deepEqual(
     deps.map((d) => [d.name, d.version, d.approximate, d.dev]),
     [
       ["fast-xml-parser", "4.3.6", true, false],
+      // バージョンの記載が無いものは version "" で残す
+      ["lodash", "", true, false],
       ["tsx", "4.7.0", true, true],
+      ["vitest", "", true, true],
+    ],
+  );
+});
+
+test("requirements.txt（バージョンの記載が無いものも残す）", () => {
+  const deps = parseManifest(
+    "requirements.txt",
+    ["Django==5.1.0", "requests>=2.31", "flask", "numpy<2", "uvicorn[standard]", "pkg @ https://example.com/pkg.whl", "-r other.txt", "# comment"].join("\n"),
+  );
+  assert.deepEqual(
+    deps.map((d) => [d.name, d.version, d.approximate]),
+    [
+      ["Django", "5.1.0", false],
+      ["requests", "2.31", true],
+      ["flask", "", true],
+      ["numpy", "", true],
+      ["uvicorn", "", true],
     ],
   );
 });
@@ -130,6 +153,7 @@ test("requirements.txt / go.mod / Gemfile.lock", () => {
     [
       ["django", "4.2.1", false],
       ["requests", "2.31.0", true],
+      ["flask", "", true],
     ],
   );
   const gomod = `module github.com/me/app

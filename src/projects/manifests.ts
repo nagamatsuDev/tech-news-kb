@@ -90,9 +90,9 @@ function parsePackageJson(text: string): Parsed[] {
   const out: Parsed[] = [];
   for (const [field, dev] of [["dependencies", false], ["devDependencies", true], ["optionalDependencies", false]] as const) {
     for (const [name, range] of Object.entries<string>(json[field] ?? {})) {
-      if (/^(file|link|workspace|git|github|http):/.test(range)) continue;
-      const v = minVersion(range);
-      if (v) out.push({ ecosystem: "npm", name, version: v, approximate: true, dev });
+      if (/^(file|link|workspace|git|github|http|https|git\+[a-z]+):/.test(String(range))) continue;
+      // "*" / "latest" / "" などバージョンが読めないものも、名前だけで照合できるよう version "" で残す
+      out.push({ ecosystem: "npm", name, version: minVersion(String(range)) ?? "", approximate: true, dev });
     }
   }
   return out;
@@ -126,8 +126,12 @@ function parseRequirements(text: string): Parsed[] {
   for (const raw of text.split("\n")) {
     const line = raw.split("#")[0].trim();
     if (!line || line.startsWith("-")) continue;
-    const m = line.match(/^([A-Za-z0-9_.\-]+)(?:\[[^\]]*\])?\s*(==|>=|~=)\s*([0-9][^\s;,]*)/);
-    if (m) out.push({ ecosystem: "PyPI", name: m[1], version: m[3], approximate: m[2] !== "==", dev: false });
+    // 名前の後ろは「バージョン指定・環境マーカー」か何も無いもの（URL 指定 "name @ https://..." などは読まない）
+    const m = line.match(/^([A-Za-z0-9][A-Za-z0-9_.\-]*)(?:\[[^\]]*\])?\s*((?:[=<>!~;,]).*)?$/);
+    if (!m) continue;
+    const v = (m[2] ?? "").match(/^(==|>=|~=)\s*([0-9][^\s;,]*)/);
+    // バージョンの記載が無い（または "<2" "!=1.0" だけ）ものは version "" で残す
+    out.push({ ecosystem: "PyPI", name: m[1], version: v?.[2] ?? "", approximate: v?.[1] !== "==", dev: false });
   }
   return out;
 }

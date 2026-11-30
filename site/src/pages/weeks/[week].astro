@@ -77,9 +77,9 @@ const columns = [
       <label
         id="f-deps-wrap"
         class="hidden flex items-center gap-1 font-medium text-gray-700"
-        title="言語の設定だけで一致し、読み込んだ依存ファイルに対象パッケージが無いものを隠します"
+        title="読み込んだ依存ファイルに対象パッケージがあるものだけを表示します（影響範囲外と分かったものは除く。バージョンが分からないものは表示）"
       >
-        <input id="f-deps" type="checkbox" class="rounded border-gray-300" /> 言語の一致は依存ファイルにあるもののみ<span id="f-deps-count" class="font-normal text-gray-400"></span>
+        <input id="f-deps" type="checkbox" class="rounded border-gray-300" /> 依存しているライブラリ（パッケージ）のみ表示<span id="f-deps-count" class="font-normal text-gray-400"></span>
       </label>
       <span class="mx-1 h-4 w-px bg-gray-200"></span>
       {SEVERITIES.map((s) => (
@@ -91,7 +91,9 @@ const columns = [
       <label class="flex items-center gap-1 text-red-700">
         <input id="f-kev" type="checkbox" class="rounded border-gray-300" /> 🔥 KEV のみ（{kevCount}）
       </label>
-      <input id="f-q" type="search" placeholder="CVE・製品名・パッケージ名" class="ml-auto w-full rounded-lg border border-gray-200 px-3 py-1.5 sm:w-64" />
+      <div id="f-q" class="chip-search ml-auto flex w-full cursor-text flex-wrap items-center gap-1 rounded-lg border border-gray-200 bg-white px-2 py-1 sm:w-72">
+        <input type="search" placeholder="CVE・製品名・パッケージ名" aria-label="検索" class="min-w-[6rem] flex-1 border-0 p-0.5 text-xs focus:outline-none focus:ring-0" />
+      </div>
     </div>
 
     {vulns.length === 0 ? (
@@ -119,6 +121,18 @@ const columns = [
       <span>読み込んだ依存ファイルを OSV.dev で照合し、対応完了にしていないものを表示します（結果は 1 日キャッシュ）。</span>
       <label class="flex items-center gap-1"><input id="past-show-done" type="checkbox" class="rounded border-gray-300" /> 対応完了も表示</label>
       <button type="button" id="past-refresh" class="ml-auto rounded-lg border border-gray-200 px-3 py-1 hover:bg-gray-50">再照合</button>
+    </div>
+    <!-- 絞り込み（ホームのボードと同じ。状態は別に持つ） -->
+    <div class="mb-4 flex flex-wrap items-center gap-2 rounded-xl border border-gray-200 bg-white px-4 py-3 text-xs">
+      {SEVERITIES.map((s) => (
+        <button type="button" data-past-sev-filter={s} class="rounded-full border border-gray-200 bg-white px-2.5 py-1 text-gray-700">
+          <span class={`mr-1 inline-block h-2 w-2 rounded-full ${SEV_STYLE[s].dot}`}></span>{SEV_STYLE[s].label}
+          <span class="past-sev-count text-gray-400"></span>
+        </button>
+      ))}
+      <div id="past-q" class="chip-search ml-auto flex w-full cursor-text flex-wrap items-center gap-1 rounded-lg border border-gray-200 bg-white px-2 py-1 sm:w-72">
+        <input type="search" placeholder="CVE・タイトル・パッケージ名" aria-label="過去の未対応を検索" class="min-w-[6rem] flex-1 border-0 p-0.5 text-xs focus:outline-none focus:ring-0" />
+      </div>
     </div>
     <p id="past-message" class="mb-3 text-sm text-gray-500"></p>
     <div id="past-list" class="grid gap-2 md:grid-cols-2"></div>
