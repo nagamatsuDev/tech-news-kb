@@ -7,6 +7,7 @@
 import type { Vulnerability } from "../../../src/types/vuln.js";
 import { safeUrl } from "../../../src/shared/sanitize.js";
 import SeverityBadge from "./SeverityBadge.astro";
+import CopyId from "./CopyId.astro";
 import { fmtDate } from "../lib/vulns";
 
 interface Props {
@@ -19,51 +20,60 @@ const links = v.links.map((l) => ({ ...l, safe: safeUrl(l.url) })).filter((l) =>
 const title = v.titleJa || v.title;
 ---
 
+<!-- 枠（内側の余白 p-3 の部分）と左端の ⋮⋮ だけがドラッグできる（カーソルは手のひら）。
+     中身（.card-body）は普通のカーソルでドラッグしない（board-ui.ts） -->
 <article
-  class="vuln-card group rounded-lg border border-gray-200 bg-white p-3 text-sm shadow-sm"
-  draggable="true"
+  class="vuln-card group relative cursor-grab rounded-lg border border-gray-200 bg-white p-3 pl-4 text-sm shadow-sm active:cursor-grabbing"
+  title="枠か ⋮⋮ をドラッグして列を移動できます"
   data-uuid={v.uuid}
   data-ids={v.ids.join(" ")}
+  data-pkgs={v.packages.map((p) => p.name.toLowerCase()).join(" ")}
+  data-os={v.os.join("|")}
+  data-langs={v.languages.join("|")}
   data-sev={v.severity}
   data-kev={v.kev ? "1" : ""}
   data-cvss={v.cvssScore ?? 0}
   data-text={[...v.ids, v.title, v.titleJa ?? "", ...v.products, ...v.packages.map((p) => p.name)].join(" ").toLowerCase()}
   data-match={JSON.stringify(match)}
 >
+  <!-- ドラッグの目印（マウスを乗せたときだけ出す） -->
+  <span class="drag-handle pointer-events-none absolute left-0.5 top-1/2 -translate-y-1/2 text-gray-400 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true">
+    <svg viewBox="0 0 8 14" width="8" height="14" fill="currentColor">
+      <circle cx="2" cy="2" r="1.2" /><circle cx="6" cy="2" r="1.2" />
+      <circle cx="2" cy="7" r="1.2" /><circle cx="6" cy="7" r="1.2" />
+      <circle cx="2" cy="12" r="1.2" /><circle cx="6" cy="12" r="1.2" />
+    </svg>
+  </span>
+  <div class="card-body cursor-auto" title="">
   <div class="flex flex-wrap items-center gap-1">
-    <SeverityBadge severity={v.severity} score={v.cvssScore} />
+    <!-- 危険度: 押すとツールバーの危険度ボタンと連動して絞り込む（board-ui.ts） -->
+    <button type="button" data-sev-toggle={v.severity} class="cursor-pointer rounded hover:brightness-90" title="クリックでこの危険度に絞り込み">
+      <SeverityBadge severity={v.severity} score={v.cvssScore} />
+    </button>
     {v.kev && (
       <span class="rounded bg-red-100 px-1.5 py-0.5 text-xs font-semibold text-red-700" title={v.kev.requiredAction}>
         🔥 悪用確認{v.kev.ransomware ? "・ランサムウェア" : ""}
       </span>
     )}
-    <button
-      type="button"
-      class="copy-id inline-flex items-center gap-1 rounded px-1 py-0.5 font-mono text-xs text-gray-600 hover:bg-gray-100 hover:text-gray-900"
-      data-copy-id={v.ids[0]}
-      title="クリックでコピー"
-      aria-label={`${v.ids[0]} をコピー`}
-    >
-      <span>{v.ids[0]}</span>
-      <span class="copy-icon inline-flex">
-        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667z" />
-          <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" />
-        </svg>
-      </span>
-    </button>
     <span class="match-badge hidden rounded px-1.5 py-0.5 text-xs font-semibold"></span>
     <span class="gone-badge hidden rounded bg-gray-100 px-1.5 py-0.5 text-xs text-gray-600">依存から外れた</span>
     <time class="ml-auto text-xs text-gray-400" datetime={v.publishedAt}>{fmtDate(v.publishedAt)}</time>
   </div>
-
+  <!-- ID（2 行目。先頭の ID と別名） -->
+  <div class="mt-1 flex flex-wrap items-center gap-1">
+    {v.ids.slice(0, 1).map((id) => <CopyId id={id} />)}
+    {v.ids.length > 1 && <span class="text-xs text-gray-400">別名:</span>}
+    {v.ids.slice(1).map((id) => <CopyId id={id} />)}
+  </div>
+  <!-- 3 行目: タグ（OS・言語・依存ファイルにある対象パッケージ）。押すと検索欄に入って絞り込む
+       見た目は board-ui.ts（styleTag）が付け直す。パッケージは board-ui.ts で入れる。何も無ければ隠す -->
+  <div class={`tag-row mt-1 flex-wrap gap-1 ${v.os.length || v.languages.length ? "flex" : "hidden"}`}>
+    {v.os.map((o) => <button type="button" data-tag-kind="os" data-tag-value={o} class="cursor-pointer rounded border border-transparent bg-slate-100 px-1.5 py-0.5 text-xs leading-4 text-slate-700 hover:border-gray-900">{o}</button>)}
+    {v.languages.map((l) => <button type="button" data-tag-kind="lang" data-tag-value={l} class="cursor-pointer rounded border border-transparent bg-violet-50 px-1.5 py-0.5 text-xs leading-4 text-violet-700 hover:border-gray-900">{l}</button>)}
+    <span class="dep-labels contents"></span>
+  </div>
   <p class="mt-1.5 font-medium leading-snug text-gray-900">{title}</p>
   <p class="match-reason mt-0.5 hidden text-xs text-red-700"></p>
-
-  <div class="mt-1 flex flex-wrap gap-1">
-    {v.os.map((o) => <span class="rounded bg-slate-100 px-1.5 py-0.5 text-xs text-slate-700">{o}</span>)}
-    {v.languages.map((l) => <span class="rounded bg-violet-50 px-1.5 py-0.5 text-xs text-violet-700">{l}</span>)}
-  </div>
 
   <details class="mt-2">
     <summary class="cursor-pointer select-none text-xs text-gray-500 hover:text-gray-700">
@@ -103,22 +113,6 @@ const title = v.titleJa || v.title;
         ))}
       </ul>
     )}
-    {v.ids.length > 1 && (
-      <p class="mt-2 flex flex-wrap items-center gap-1 text-xs text-gray-400">
-        別名:
-        {v.ids.slice(1).map((id) => (
-          <button type="button" class="copy-id inline-flex items-center gap-1 rounded px-1 font-mono text-gray-500 hover:bg-gray-100" data-copy-id={id} title="クリックでコピー" aria-label={`${id} をコピー`}>
-            <span>{id}</span>
-            <span class="copy-icon inline-flex">
-              <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667z" />
-                <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" />
-              </svg>
-            </span>
-          </button>
-        ))}
-      </p>
-    )}
     <p class="mt-1 font-mono text-[10px] text-gray-300">{v.uuid}</p>
   </details>
 
@@ -130,4 +124,15 @@ const title = v.titleJa || v.title;
       <option value="done">対応完了</option>
     </select>
   </label>
+  </div>
 </article>
+
+
+<style>
+  /* カードは 1000 枚を超えるので、画面外のカードはレイアウト・描画を後回しにする（表示・絞り込みの高速化）。
+     高さは一度描画した実寸を覚え、まだのものは 200px と仮定する */
+  .vuln-card {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 200px;
+  }
+</style>

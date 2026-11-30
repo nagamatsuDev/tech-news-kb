@@ -19,10 +19,15 @@ function renderDepsSummary(store: DepsStore) {
     el.textContent = "まだ読み込んでいません";
     return;
   }
-  const approx = store.deps.filter((d) => d.approximate).length;
+  const approx = store.deps.filter((d) => d.approximate && d.version).length;
+  const unknown = store.deps.filter((d) => !d.version).length;
+  const notes = [
+    approx ? `${approx} 件は package.json などの範囲から推定` : "",
+    unknown ? `${unknown} 件はバージョンの記載が無く、名前だけで照合` : "",
+  ].filter(Boolean);
   el.textContent =
     `${store.files.map((f) => `${f.name}（${f.count} 件）`).join("、")} — 合計 ${store.deps.length} パッケージ` +
-    (approx ? `（うち ${approx} 件は package.json の範囲から推定。正確に照合するにはロックファイルを読み込んでください）` : "");
+    (notes.length ? `（うち ${notes.join("、")}。正確に照合するにはロックファイルを読み込んでください）` : "");
 }
 
 function fill() {
