@@ -23,7 +23,7 @@ const title = v.titleJa || v.title;
 <!-- 枠（内側の余白 p-3 の部分）と左端の ⋮⋮ だけがドラッグできる（カーソルは手のひら）。
      中身（.card-body）は普通のカーソルでドラッグしない（board-ui.ts） -->
 <article
-  class="vuln-card group relative cursor-grab rounded-lg border border-gray-200 bg-white p-3 text-sm shadow-sm active:cursor-grabbing"
+  class="vuln-card group relative cursor-grab rounded-lg border border-gray-200 bg-white p-3 pl-4 text-sm shadow-sm active:cursor-grabbing"
   title="枠か ⋮⋮ をドラッグして列を移動できます"
   data-uuid={v.uuid}
   data-ids={v.ids.join(" ")}
