@@ -182,6 +182,9 @@ export function createTag(kind: TagKind, value: string, selected: boolean): HTML
 }
 
 export function styleTag(b: HTMLElement, selected: boolean) {
+  // 状態が変わらないタグは触らない（入力のたびに全タグの class を書き直すと重い）
+  if (b.dataset.styled === String(selected)) return;
+  b.dataset.styled = String(selected);
   const kind = b.dataset.tagKind as TagKind;
   b.className = `cursor-pointer rounded border px-1.5 py-0.5 text-xs leading-4 hover:border-gray-900 ${
     selected ? `border-gray-900 bg-gray-900 text-white${kind === "pkg" ? " font-mono" : ""}` : TAG_STYLE[kind]

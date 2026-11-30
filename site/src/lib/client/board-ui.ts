@@ -42,9 +42,18 @@ const filters = { matchedOnly: false, depsOnly: false, kevOnly: false, sev: new 
 /** 過去の未対応タブの絞り込み（ホームとは別に持つ） */
 const pastFilters = { sev: new Set<string>() };
 
+const SEVERITY_KEYS = Object.keys(SEVERITY_RANK) as Severity[];
+
 const boardPanel = () => document.querySelector<HTMLElement>('[data-panel="board"]');
 const pastPanel = () => document.querySelector<HTMLElement>('[data-panel="past"]');
-const searchRoot = (id: string) => document.getElementById(id) ?? document.createElement("div");
+/** 検索欄の HTML が無ければ、入力欄だけを持つ見えない枠で代用する（初期化で落ちないように） */
+function searchRoot(id: string): HTMLElement {
+  const root = document.getElementById(id);
+  if (root?.querySelector("input")) return root;
+  const fallback = document.createElement("div");
+  fallback.append(document.createElement("input"));
+  return fallback;
+}
 const homeSearch = new ChipSearch(searchRoot("f-q"), () => applyFilters());
 const pastSearch = new ChipSearch(searchRoot("past-q"), () => drawPast());
 
@@ -228,12 +237,20 @@ function initBoard() {
   });
 
   // ドラッグ & ドロップ: カードの枠と ⋮⋮（中身 .card-body の外側）を掴んだときだけドラッグできる
-  document.addEventListener("mousedown", (e) => {
+  // pointerdown はマウス・タッチ・ペン共通（mousedown だけだとタッチで掴めない）
+  let grabbed: HTMLElement | undefined;
+  document.addEventListener("pointerdown", (e) => {
     const target = e.target as Element | null;
     const card = target?.closest?.<HTMLElement>(".vuln-card");
-    if (card) card.draggable = !target?.closest(".card-body");
+    if (!card) return;
+    card.draggable = !target?.closest(".card-body");
+    grabbed = card;
   });
-  document.addEventListener("mouseup", () => cards().forEach((c) => (c.draggable = false)));
+  // 離したら掴んだカードだけ戻す（全カードは触らない）
+  document.addEventListener("pointerup", () => {
+    if (grabbed) grabbed.draggable = false;
+    grabbed = undefined;
+  });
   document.addEventListener("dragstart", (e) => {
     const card = (e.target as HTMLElement).closest?.<HTMLElement>(".vuln-card");
     if (card && e.dataTransfer) {
@@ -283,7 +300,8 @@ function initBoard() {
   document.addEventListener("click", (e) => {
     const badge = (e.target as Element | null)?.closest?.<HTMLElement>("[data-sev-toggle]");
     if (!badge) return;
-    const sev = badge.dataset.sevToggle!;
+    const sev = badge.dataset.sevToggle ?? "";
+    if (!(SEVERITY_KEYS as readonly string[]).includes(sev)) return; // 想定外の値はセレクタに入れない
     const past = badge.closest<HTMLElement>("[data-panel]")?.dataset.panel === "past";
     document.querySelector<HTMLButtonElement>(past ? `[data-past-sev-filter="${sev}"]` : `[data-sev-filter="${sev}"]`)?.click();
   });
