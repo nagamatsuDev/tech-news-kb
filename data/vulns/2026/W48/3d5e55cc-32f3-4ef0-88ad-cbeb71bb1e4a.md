@@ -2,10 +2,11 @@
 {
   "uuid": "3d5e55cc-32f3-4ef0-88ad-cbeb71bb1e4a",
   "ids": [
-    "CVE-2026-134023"
+    "CVE-2026-134023",
+    "GHSA-46f8-hgf3-9p6m"
   ],
-  "title": "TastyIgniter is an open-source online ordering, table reservation, and restaurant management system.",
-  "summary": "TastyIgniter is an open-source online ordering, table reservation, and restaurant management system. Prior to 4.2.0, checkResetPasswordCode() in src/Auth/Models/User.php compares a submitted reset code with the stored 42-character token using a normal string comparison, which can return after the first differing byte instead of taking constant time. The password-reset flow exposes this comparison to remote requests, but the endpoint is rate-limited to six requests per minute per IP, and the advisory reports no live exploit or practical token-recovery demonstration. Recovering a high-entropy reset code through the constrained timing signal could permit an unauthorized password reset. This issue is fixed in version 4.2.0.",
+  "title": "TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)",
+  "summary": "### Summary The password-reset code verification compares the submitted code to the stored value using PHP's `!=` operator instead of a constant-time comparison function, creating a theoretical timing side-channel on a security-sensitive token comparison. ### Details `checkResetPasswordCode()` (`src/Auth/Models/User.php`, ~lines 160-175): if ($this->reset_code != $resetCode) { return false; } PHP's `!=` on strings short-circuits on the first differing byte, which is a textbook timing side-channel for a security token comparison, versus using `hash_equals()`. ### PoC Not exploited live. The log",
   "translation": "none",
   "severity": "high",
   "cvssScore": 7.4,
@@ -15,9 +16,17 @@
     "PHP"
   ],
   "products": [],
-  "packages": [],
+  "packages": [
+    {
+      "ecosystem": "Packagist",
+      "name": "tastyigniter/ti-ext-user",
+      "vulnerableRange": "< 4.2.0",
+      "fixedVersion": "4.2.0"
+    }
+  ],
   "sources": [
-    "nvd"
+    "nvd",
+    "ghsa"
   ],
   "links": [
     {
@@ -33,14 +42,20 @@
       "label": "NVD CVE-2026-134023"
     },
     {
+      "kind": "detail",
+      "url": "https://github.com/advisories/GHSA-46f8-hgf3-9p6m",
+      "host": "github.com",
+      "label": "GitHub Advisory GHSA-46f8-hgf3-9p6m"
+    },
+    {
       "kind": "patch",
-      "url": "https://github.com/tastyigniter/ti-ext-user/commit/a4b10ba2ccff2e00889496ffa98ad61732922ca6",
+      "url": "https://github.com/tastyigniter/ti-ext-user/pull/47",
       "host": "github.com",
       "label": "修正 (github.com)"
     },
     {
       "kind": "patch",
-      "url": "https://github.com/tastyigniter/ti-ext-user/pull/47",
+      "url": "https://github.com/tastyigniter/ti-ext-user/commit/a4b10ba2ccff2e00889496ffa98ad61732922ca6",
       "host": "github.com",
       "label": "修正 (github.com)"
     },
@@ -52,27 +67,29 @@
     }
   ],
   "publishedAt": "2026-11-23T23:17:05.283Z",
-  "updatedAt": "2026-11-24T16:17:56.610Z",
+  "updatedAt": "2026-11-30T20:55:52Z",
   "firstSeenAt": "2026-11-24T09:50:50.375Z",
   "week": "2026-W48"
 }
 ---
 
-# TastyIgniter is an open\-source online ordering, table reservation, and restaurant management system\.
+# TastyIgniter\: Password reset code comparison is not constant\-time \(timing side\-channel\)
 
-- **ID**: CVE\-2026\-134023
+- **ID**: CVE\-2026\-134023 / GHSA\-46f8\-hgf3\-9p6m
 - **危険度**: High（重要） (CVSS 7.4)
 - **言語**: PHP
+- **パッケージ**: Packagist/tastyigniter/ti\-ext\-user &lt; 4\.2\.0 → 4\.2\.0
 - **公開**: 2026-11-23
 
 ## 原文
 
-TastyIgniter is an open\-source online ordering, table reservation, and restaurant management system\. Prior to 4\.2\.0, checkResetPasswordCode\(\) in src/Auth/Models/User\.php compares a submitted reset code with the stored 42\-character token using a normal string comparison, which can return after the first differing byte instead of taking constant time\. The password\-reset flow exposes this comparison to remote requests, but the endpoint is rate\-limited to six requests per minute per IP, and the advisory reports no live exploit or practical token\-recovery demonstration\. Recovering a high\-entropy reset code through the constrained timing signal could permit an unauthorized password reset\. This issue is fixed in version 4\.2\.0\.
+\#\#\# Summary The password\-reset code verification compares the submitted code to the stored value using PHP's \`\!\=\` operator instead of a constant\-time comparison function, creating a theoretical timing side\-channel on a security\-sensitive token comparison\. \#\#\# Details \`checkResetPasswordCode\(\)\` \(\`src/Auth/Models/User\.php\`, \~lines 160\-175\)\: if \(\$this\-&gt;reset\_code \!\= \$resetCode\) \{ return false; \} PHP's \`\!\=\` on strings short\-circuits on the first differing byte, which is a textbook timing side\-channel for a security token comparison, versus using \`hash\_equals\(\)\`\. \#\#\# PoC Not exploited live\. The log
 
 ## リンク
 
 - [ベンダー発表 \(github\.com\)](<https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-46f8-hgf3-9p6m>)
 - [NVD CVE\-2026\-134023](<https://nvd.nist.gov/vuln/detail/CVE-2026-134023>)
-- [修正 \(github\.com\)](<https://github.com/tastyigniter/ti-ext-user/commit/a4b10ba2ccff2e00889496ffa98ad61732922ca6>)
+- [GitHub Advisory GHSA\-46f8\-hgf3\-9p6m](<https://github.com/advisories/GHSA-46f8-hgf3-9p6m>)
 - [修正 \(github\.com\)](<https://github.com/tastyigniter/ti-ext-user/pull/47>)
+- [修正 \(github\.com\)](<https://github.com/tastyigniter/ti-ext-user/commit/a4b10ba2ccff2e00889496ffa98ad61732922ca6>)
 - [github\.com](<https://github.com/tastyigniter/ti-ext-user/releases/tag/v4.2.0>)

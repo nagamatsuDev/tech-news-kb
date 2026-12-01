@@ -20,6 +20,12 @@
   "links": [
     {
       "kind": "vendor",
+      "url": "https://access.redhat.com/errata/RHSA-2026:104792",
+      "host": "access.redhat.com",
+      "label": "ベンダー発表 (access.redhat.com)"
+    },
+    {
+      "kind": "vendor",
       "url": "https://access.redhat.com/security/cve/CVE-2026-136328",
       "host": "access.redhat.com",
       "label": "ベンダー発表 (access.redhat.com)"
@@ -44,7 +50,7 @@
     }
   ],
   "publishedAt": "2026-11-24T20:18:53.347Z",
-  "updatedAt": "2026-11-25T17:17:48.623Z",
+  "updatedAt": "2026-12-01T05:18:36.253Z",
   "firstSeenAt": "2026-11-25T05:13:17.065Z",
   "week": "2026-W48"
 }
@@ -62,6 +68,7 @@ A flaw was found in the file\-psd plugin in GIMP\. When processing a specially c
 
 ## リンク
 
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:104792>)
 - [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/security/cve/CVE-2026-136328>)
 - [NVD CVE\-2026\-136328](<https://nvd.nist.gov/vuln/detail/CVE-2026-136328>)
 - [bugzilla\.redhat\.com](<https://bugzilla.redhat.com/show_bug.cgi?id=2583381>)

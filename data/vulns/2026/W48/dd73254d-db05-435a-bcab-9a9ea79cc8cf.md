@@ -12,27 +12,29 @@
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "tanium engage"
+  ],
   "packages": [],
   "sources": [
     "nvd"
   ],
   "links": [
     {
+      "kind": "vendor",
+      "url": "https://security.tanium.com/TAN-2026-141",
+      "host": "security.tanium.com",
+      "label": "ベンダー発表 (security.tanium.com)"
+    },
+    {
       "kind": "detail",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134620",
       "host": "nvd.nist.gov",
       "label": "NVD CVE-2026-134620"
-    },
-    {
-      "kind": "reference",
-      "url": "https://security.tanium.com/TAN-2026-141",
-      "host": "security.tanium.com",
-      "label": "security.tanium.com"
     }
   ],
   "publishedAt": "2026-11-24T00:17:31.403Z",
-  "updatedAt": "2026-11-24T20:18:51.810Z",
+  "updatedAt": "2026-11-30T13:44:32.307Z",
   "firstSeenAt": "2026-11-24T09:50:50.375Z",
   "week": "2026-W48"
 }
@@ -50,5 +52,5 @@ Tanium addressed a command injection vulnerability in Engage\.
 
 ## リンク
 
+- [ベンダー発表 \(security\.tanium\.com\)](<https://security.tanium.com/TAN-2026-141>)
 - [NVD CVE\-2026\-134620](<https://nvd.nist.gov/vuln/detail/CVE-2026-134620>)
-- [security\.tanium\.com](<https://security.tanium.com/TAN-2026-141>)
