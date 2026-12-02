@@ -12,33 +12,23 @@
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "tooljet tooljet"
+  ],
   "packages": [],
   "sources": [
     "nvd"
   ],
   "links": [
     {
-      "kind": "vendor",
-      "url": "https://github.com/ToolJet/ToolJet/security/advisories/GHSA-7g4q-wmw6-7r36",
-      "host": "github.com",
-      "label": "ベンダー発表 (github.com)"
-    },
-    {
       "kind": "detail",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536",
       "host": "nvd.nist.gov",
       "label": "NVD CVE-2026-137536"
-    },
-    {
-      "kind": "reference",
-      "url": "https://www.vulncheck.com/advisories/tooljet-before-3.21.94-beta-account-takeover-via-sso-email-based-account-linking",
-      "host": "www.vulncheck.com",
-      "label": "www.vulncheck.com"
     }
   ],
   "publishedAt": "2026-11-26T16:18:06.410Z",
-  "updatedAt": "2026-11-26T16:18:06.537Z",
+  "updatedAt": "2026-12-01T18:17:25.350Z",
   "firstSeenAt": "2026-11-27T04:45:50.968Z",
   "week": "2026-W48"
 }
@@ -56,6 +46,4 @@ ToolJet before 3\.21\.94\-beta contains an authentication bypass in its server O
 
 ## リンク
 
-- [ベンダー発表 \(github\.com\)](<https://github.com/ToolJet/ToolJet/security/advisories/GHSA-7g4q-wmw6-7r36>)
 - [NVD CVE\-2026\-137536](<https://nvd.nist.gov/vuln/detail/CVE-2026-137536>)
-- [www\.vulncheck\.com](<https://www.vulncheck.com/advisories/tooljet-before-3.21.94-beta-account-takeover-via-sso-email-based-account-linking>)

@@ -5,7 +5,7 @@
     "CVE-2026-22865",
     "GHSA-mqwm-5m85-gmcv"
   ],
-  "title": "Gradle causes failure to disable repositories exposing builds to malicious artifacts",
+  "title": "Gradle resolves dependencies from the next repository when a repository does not answer",
   "summary": "### Impact When resolving dependencies, Gradle searches repositories in declaration order. If it encounters connection errors, Gradle will disable the repository and fail dependency resolution. This is necessary for both reproducibility and security reasons to prevent dependencies from being resolved from other repositories without warning. In previous versions of Gradle, some exceptions were not treated as fatal errors and would not cause a repository to be disabled. If a build encountered one of these exceptions, Gradle would continue to the next repository in the list and potentially resolv",
   "translation": "none",
   "severity": "high",
@@ -89,13 +89,13 @@
     }
   ],
   "publishedAt": "2026-11-23T15:41:57Z",
-  "updatedAt": "2026-11-23T15:41:58Z",
+  "updatedAt": "2026-12-02T16:21:02Z",
   "firstSeenAt": "2026-11-24T09:50:50.375Z",
   "week": "2026-W48"
 }
 ---
 
-# Gradle causes failure to disable repositories exposing builds to malicious artifacts
+# Gradle resolves dependencies from the next repository when a repository does not answer
 
 - **ID**: CVE\-2026\-22865 / GHSA\-mqwm\-5m85\-gmcv
 - **危険度**: High（重要）
