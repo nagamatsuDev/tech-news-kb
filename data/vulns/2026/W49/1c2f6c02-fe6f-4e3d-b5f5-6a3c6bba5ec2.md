@@ -20,13 +20,19 @@
   "links": [
     {
       "kind": "vendor",
-      "url": "https://access.redhat.com/errata/RHSA-2026:105342",
+      "url": "https://access.redhat.com/errata/RHSA-2026:105331",
       "host": "access.redhat.com",
       "label": "ベンダー発表 (access.redhat.com)"
     },
     {
       "kind": "vendor",
-      "url": "https://access.redhat.com/security/cve/CVE-2026-115422",
+      "url": "https://access.redhat.com/errata/RHSA-2026:105332",
+      "host": "access.redhat.com",
+      "label": "ベンダー発表 (access.redhat.com)"
+    },
+    {
+      "kind": "vendor",
+      "url": "https://access.redhat.com/errata/RHSA-2026:105333",
       "host": "access.redhat.com",
       "label": "ベンダー発表 (access.redhat.com)"
     },
@@ -44,7 +50,7 @@
     }
   ],
   "publishedAt": "2026-11-30T23:17:22.990Z",
-  "updatedAt": "2026-12-01T14:18:06.540Z",
+  "updatedAt": "2026-12-03T17:17:33.327Z",
   "firstSeenAt": "2026-12-01T11:28:57.363Z",
   "week": "2026-W49"
 }
@@ -62,7 +68,8 @@ A flaw was found in 389 Directory Server\. The Virtual List View \(VLV\) candida
 
 ## リンク
 
-- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:105342>)
-- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/security/cve/CVE-2026-115422>)
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:105331>)
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:105332>)
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:105333>)
 - [NVD CVE\-2026\-115422](<https://nvd.nist.gov/vuln/detail/CVE-2026-115422>)
 - [bugzilla\.redhat\.com](<https://bugzilla.redhat.com/show_bug.cgi?id=2558786>)

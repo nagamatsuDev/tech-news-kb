@@ -5,8 +5,8 @@
     "CVE-2026-61832",
     "GHSA-9xfw-vx6g-wpmm"
   ],
-  "title": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
-  "summary": "### Impact **PHP Object Injection leading to Remote Code Execution (RCE).** The extension/store management handlers deserialize an HTTP response body with an unrestricted `unserialize()` (no `allowed_classes` restriction), while the bundled HTTP client disables TLS certificate verification by default. Because the certificate of the remote endpoint is not validated, a network / man-in-the-middle (MITM) attacker positioned on the path to the store endpoint (e.g. via DNS spoofing, a hostile/shared network, or a compromised resolver/upstream) can substitute the response body with an attacker-chose",
+  "title": "NukeViet CMS is a multi Content Management System.",
+  "summary": "NukeViet CMS is a multi Content Management System. Prior to 4.6.00, a network attacker who can alter outbound traffic to the extension store can exploit the HTTP client's disabled sslverify setting to substitute a serialized response. Extension-store handlers pass the response to unserialize() without an allowed_classes restriction, allowing an in-tree GuzzleHttp\\Cookie\\FileCookieJar gadget to write attacker-controlled content to a chosen path. When a GODADMIN opens or uses the store list, detail, install, or update functions, the substituted response can write a PHP file under the web root and execute code as the web-server user. This issue is fixed in version 4.6.00.",
   "translation": "none",
   "severity": "high",
   "cvssScore": 7.5,
@@ -16,14 +16,7 @@
     "PHP"
   ],
   "products": [],
-  "packages": [
-    {
-      "ecosystem": "Packagist",
-      "name": "nukeviet/nukeviet",
-      "vulnerableRange": "< 4.6.00",
-      "fixedVersion": "4.6.00"
-    }
-  ],
+  "packages": [],
   "sources": [
     "nvd",
     "ghsa"
@@ -67,23 +60,22 @@
     }
   ],
   "publishedAt": "2026-11-20T19:18:52.917Z",
-  "updatedAt": "2026-11-30T19:55:15Z",
+  "updatedAt": "2026-12-02T21:11:35.623Z",
   "firstSeenAt": "2026-11-24T09:50:50.375Z",
   "week": "2026-W47"
 }
 ---
 
-# NukeViet CMS\: PHP Object Injection to RCE in extension store via unverified HTTP response
+# NukeViet CMS is a multi Content Management System\.
 
 - **ID**: CVE\-2026\-61832 / GHSA\-9xfw\-vx6g\-wpmm
 - **危険度**: High（重要） (CVSS 7.5)
 - **言語**: PHP
-- **パッケージ**: Packagist/nukeviet/nukeviet &lt; 4\.6\.00 → 4\.6\.00
 - **公開**: 2026-11-20
 
 ## 原文
 
-\#\#\# Impact \*\*PHP Object Injection leading to Remote Code Execution \(RCE\)\.\*\* The extension/store management handlers deserialize an HTTP response body with an unrestricted \`unserialize\(\)\` \(no \`allowed\_classes\` restriction\), while the bundled HTTP client disables TLS certificate verification by default\. Because the certificate of the remote endpoint is not validated, a network / man\-in\-the\-middle \(MITM\) attacker positioned on the path to the store endpoint \(e\.g\. via DNS spoofing, a hostile/shared network, or a compromised resolver/upstream\) can substitute the response body with an attacker\-chose
+NukeViet CMS is a multi Content Management System\. Prior to 4\.6\.00, a network attacker who can alter outbound traffic to the extension store can exploit the HTTP client's disabled sslverify setting to substitute a serialized response\. Extension\-store handlers pass the response to unserialize\(\) without an allowed\_classes restriction, allowing an in\-tree GuzzleHttp\\Cookie\\FileCookieJar gadget to write attacker\-controlled content to a chosen path\. When a GODADMIN opens or uses the store list, detail, install, or update functions, the substituted response can write a PHP file under the web root and execute code as the web\-server user\. This issue is fixed in version 4\.6\.00\.
 
 ## リンク
 
