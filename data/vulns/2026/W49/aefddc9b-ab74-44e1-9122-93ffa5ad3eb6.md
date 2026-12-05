@@ -12,7 +12,9 @@
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "monospace directus"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -20,13 +22,13 @@
   "links": [
     {
       "kind": "vendor",
-      "url": "https://github.com/directus/directus/security/advisories/GHSA-qqmv-5p3g-px89",
+      "url": "https://github.com/directus/directus/security/advisories/GHSA-xjxq-pj7h-g676",
       "host": "github.com",
       "label": "ベンダー発表 (github.com)"
     },
     {
       "kind": "vendor",
-      "url": "https://github.com/directus/directus/security/advisories/GHSA-xjxq-pj7h-g676",
+      "url": "https://github.com/directus/directus/security/advisories/GHSA-qqmv-5p3g-px89",
       "host": "github.com",
       "label": "ベンダー発表 (github.com)"
     },
@@ -56,7 +58,7 @@
     }
   ],
   "publishedAt": "2026-12-02T12:17:24.130Z",
-  "updatedAt": "2026-12-02T17:17:36.430Z",
+  "updatedAt": "2026-12-04T15:12:59.910Z",
   "firstSeenAt": "2026-12-02T17:59:21.075Z",
   "week": "2026-W49"
 }
@@ -74,8 +76,8 @@ Directus 10\.13\.0 before 12\.1\.0 contains an incomplete fix for CVE\-2026\-354
 
 ## リンク
 
-- [ベンダー発表 \(github\.com\)](<https://github.com/directus/directus/security/advisories/GHSA-qqmv-5p3g-px89>)
 - [ベンダー発表 \(github\.com\)](<https://github.com/directus/directus/security/advisories/GHSA-xjxq-pj7h-g676>)
+- [ベンダー発表 \(github\.com\)](<https://github.com/directus/directus/security/advisories/GHSA-qqmv-5p3g-px89>)
 - [NVD CVE\-2026\-142071](<https://nvd.nist.gov/vuln/detail/CVE-2026-142071>)
 - [修正 \(github\.com\)](<https://github.com/directus/directus/pull/27803>)
 - [github\.com](<https://github.com/directus/directus>)
