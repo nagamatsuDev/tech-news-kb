@@ -34,6 +34,12 @@
     },
     {
       "kind": "reference",
+      "url": "https://git.kernel.org/stable/c/76c8e15be0dded08b7772b64bfbfc964bfe38146",
+      "host": "git.kernel.org",
+      "label": "git.kernel.org"
+    },
+    {
+      "kind": "reference",
       "url": "https://git.kernel.org/stable/c/92f78b000427f5705171497135fe4f0d202c0a88",
       "host": "git.kernel.org",
       "label": "git.kernel.org"
@@ -49,16 +55,10 @@
       "url": "https://git.kernel.org/stable/c/dbd62ad55a4c898f5a4c9edb20c0c062afb799df",
       "host": "git.kernel.org",
       "label": "git.kernel.org"
-    },
-    {
-      "kind": "reference",
-      "url": "https://git.kernel.org/stable/c/ee9cfcb38b09569c50ce0ab3dabafa201c498ae1",
-      "host": "git.kernel.org",
-      "label": "git.kernel.org"
     }
   ],
   "publishedAt": "2026-11-30T14:18:18.077Z",
-  "updatedAt": "2026-12-01T06:17:34.650Z",
+  "updatedAt": "2026-12-06T01:17:11.480Z",
   "firstSeenAt": "2026-12-01T11:28:57.363Z",
   "week": "2026-W49"
 }
@@ -102,7 +102,7 @@ inet\_csk\_listen\_stop\(\) can still trigger in this window\.
 
 - [NVD CVE\-2026\-139098](<https://nvd.nist.gov/vuln/detail/CVE-2026-139098>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/35732ee7c3a78061dea9421d44d382c94f53ff6c>)
+- [git\.kernel\.org](<https://git.kernel.org/stable/c/76c8e15be0dded08b7772b64bfbfc964bfe38146>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/92f78b000427f5705171497135fe4f0d202c0a88>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/b6bdafd96b74ad0684f09599f9d56695c1854968>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/dbd62ad55a4c898f5a4c9edb20c0c062afb799df>)
-- [git\.kernel\.org](<https://git.kernel.org/stable/c/ee9cfcb38b09569c50ce0ab3dabafa201c498ae1>)

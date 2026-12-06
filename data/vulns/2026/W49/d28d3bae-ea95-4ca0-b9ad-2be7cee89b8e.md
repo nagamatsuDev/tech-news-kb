@@ -34,6 +34,12 @@
     },
     {
       "kind": "reference",
+      "url": "https://git.kernel.org/stable/c/4ef1d0ce9b1ef9d9cf7eb097bc147a765e277f04",
+      "host": "git.kernel.org",
+      "label": "git.kernel.org"
+    },
+    {
+      "kind": "reference",
       "url": "https://git.kernel.org/stable/c/702ba3c80a8736898813a2c7484d695278aa114d",
       "host": "git.kernel.org",
       "label": "git.kernel.org"
@@ -46,19 +52,13 @@
     },
     {
       "kind": "reference",
-      "url": "https://git.kernel.org/stable/c/c8538c47656f400fa8d654409d270e0c4f7eb6e5",
-      "host": "git.kernel.org",
-      "label": "git.kernel.org"
-    },
-    {
-      "kind": "reference",
-      "url": "https://git.kernel.org/stable/c/c9890f71bd693c50cf66b51dccd2bcfd06ea7164",
+      "url": "https://git.kernel.org/stable/c/9a325fc133f7f0e9915a5a012056410808579c56",
       "host": "git.kernel.org",
       "label": "git.kernel.org"
     }
   ],
   "publishedAt": "2026-12-03T10:17:40.040Z",
-  "updatedAt": "2026-12-04T04:17:36.483Z",
+  "updatedAt": "2026-12-06T01:17:45.037Z",
   "firstSeenAt": "2026-12-04T11:25:46.745Z",
   "week": "2026-W49"
 }
@@ -150,7 +150,7 @@ A frontend asking for ring\_order 5, on a dom0 built with KASAN
 
 - [NVD CVE\-2026\-143090](<https://nvd.nist.gov/vuln/detail/CVE-2026-143090>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/270cd152d1dea5356f8c9a1a7c633965600632b3>)
+- [git\.kernel\.org](<https://git.kernel.org/stable/c/4ef1d0ce9b1ef9d9cf7eb097bc147a765e277f04>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/702ba3c80a8736898813a2c7484d695278aa114d>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/8b7e3d38d9d81e9bda8df64ec039cb582bb09dcf>)
-- [git\.kernel\.org](<https://git.kernel.org/stable/c/c8538c47656f400fa8d654409d270e0c4f7eb6e5>)
-- [git\.kernel\.org](<https://git.kernel.org/stable/c/c9890f71bd693c50cf66b51dccd2bcfd06ea7164>)
+- [git\.kernel\.org](<https://git.kernel.org/stable/c/9a325fc133f7f0e9915a5a012056410808579c56>)

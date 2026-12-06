@@ -40,19 +40,25 @@
     },
     {
       "kind": "reference",
-      "url": "https://git.kernel.org/stable/c/ae64bc161e68feb6b83a331db45af372e02f3470",
+      "url": "https://git.kernel.org/stable/c/76092760d5ffbee39f3251f46debd3467a47d796",
       "host": "git.kernel.org",
       "label": "git.kernel.org"
     },
     {
       "kind": "reference",
-      "url": "https://git.kernel.org/stable/c/c335168835626e75adb726a35b82d0c50abe16d1",
+      "url": "https://git.kernel.org/stable/c/850226ae87280649d4bb91f0c23c477df952a9c2",
+      "host": "git.kernel.org",
+      "label": "git.kernel.org"
+    },
+    {
+      "kind": "reference",
+      "url": "https://git.kernel.org/stable/c/ae64bc161e68feb6b83a331db45af372e02f3470",
       "host": "git.kernel.org",
       "label": "git.kernel.org"
     }
   ],
   "publishedAt": "2026-11-30T14:18:39.387Z",
-  "updatedAt": "2026-12-01T06:17:38.697Z",
+  "updatedAt": "2026-12-06T01:17:14.400Z",
   "firstSeenAt": "2026-12-01T11:28:57.363Z",
   "week": "2026-W49"
 }
@@ -94,5 +100,6 @@ use it\.
 - [NVD CVE\-2026\-139198](<https://nvd.nist.gov/vuln/detail/CVE-2026-139198>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/3f7655f0d9186656c6f1cbc012a39c866d4aaabf>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/50144d879dd560f8159bd2693c27117682831cea>)
+- [git\.kernel\.org](<https://git.kernel.org/stable/c/76092760d5ffbee39f3251f46debd3467a47d796>)
+- [git\.kernel\.org](<https://git.kernel.org/stable/c/850226ae87280649d4bb91f0c23c477df952a9c2>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/ae64bc161e68feb6b83a331db45af372e02f3470>)
-- [git\.kernel\.org](<https://git.kernel.org/stable/c/c335168835626e75adb726a35b82d0c50abe16d1>)

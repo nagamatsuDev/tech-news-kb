@@ -40,13 +40,25 @@
     },
     {
       "kind": "reference",
+      "url": "https://git.kernel.org/stable/c/7f599ef564ae910a4f785a8dfff501debca9fa45",
+      "host": "git.kernel.org",
+      "label": "git.kernel.org"
+    },
+    {
+      "kind": "reference",
       "url": "https://git.kernel.org/stable/c/e227b511582828c5a6513f70fc6a71211e5efbf0",
+      "host": "git.kernel.org",
+      "label": "git.kernel.org"
+    },
+    {
+      "kind": "reference",
+      "url": "https://git.kernel.org/stable/c/f43d40cc56659cb6c296ac3be3d175e1c07f4288",
       "host": "git.kernel.org",
       "label": "git.kernel.org"
     }
   ],
   "publishedAt": "2026-12-03T10:17:50.880Z",
-  "updatedAt": "2026-12-04T04:17:39.717Z",
+  "updatedAt": "2026-12-06T01:17:51.723Z",
   "firstSeenAt": "2026-12-04T11:25:46.745Z",
   "week": "2026-W49"
 }
@@ -102,4 +114,6 @@ smc\_conn\_kill\(\) without running the connection and socket teardown\.
 - [NVD CVE\-2026\-143159](<https://nvd.nist.gov/vuln/detail/CVE-2026-143159>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/1e1ccba5ecef761de3138d485563b06f57b32011>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/420319c0f4236686cc5e1541636f03535d18146d>)
+- [git\.kernel\.org](<https://git.kernel.org/stable/c/7f599ef564ae910a4f785a8dfff501debca9fa45>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/e227b511582828c5a6513f70fc6a71211e5efbf0>)
+- [git\.kernel\.org](<https://git.kernel.org/stable/c/f43d40cc56659cb6c296ac3be3d175e1c07f4288>)

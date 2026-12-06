@@ -46,19 +46,19 @@
     },
     {
       "kind": "reference",
-      "url": "https://git.kernel.org/stable/c/d75e5cd72995ec2fa77ec77a593cea28e2490ff1",
+      "url": "https://git.kernel.org/stable/c/bf0a807623a3c528cf3d22fead116873c53b8ebf",
       "host": "git.kernel.org",
       "label": "git.kernel.org"
     },
     {
       "kind": "reference",
-      "url": "https://git.kernel.org/stable/c/f0807a007264d349e3c16d1cbb6c78b471434430",
+      "url": "https://git.kernel.org/stable/c/d75e5cd72995ec2fa77ec77a593cea28e2490ff1",
       "host": "git.kernel.org",
       "label": "git.kernel.org"
     }
   ],
   "publishedAt": "2026-12-03T10:17:49.210Z",
-  "updatedAt": "2026-12-04T04:17:38.630Z",
+  "updatedAt": "2026-12-06T01:17:50.137Z",
   "firstSeenAt": "2026-12-04T11:25:46.745Z",
   "week": "2026-W49"
 }
@@ -101,5 +101,5 @@ ACKs and keep the transmit fields under their existing socket locking\.
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/21417a6a763bb2effde3fb319a11ef22253d8214>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/51f7bcee744439ab2aad3ad3b48e82ab9734c976>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/708599d7070f8274f36a6eabe16ce379413a552c>)
+- [git\.kernel\.org](<https://git.kernel.org/stable/c/bf0a807623a3c528cf3d22fead116873c53b8ebf>)
 - [git\.kernel\.org](<https://git.kernel.org/stable/c/d75e5cd72995ec2fa77ec77a593cea28e2490ff1>)
-- [git\.kernel\.org](<https://git.kernel.org/stable/c/f0807a007264d349e3c16d1cbb6c78b471434430>)
