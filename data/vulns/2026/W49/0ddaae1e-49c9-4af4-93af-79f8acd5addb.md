@@ -12,27 +12,29 @@
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "langflow langflow"
+  ],
   "packages": [],
   "sources": [
     "nvd"
   ],
   "links": [
     {
+      "kind": "vendor",
+      "url": "https://www.ibm.com/support/pages/node/7297616",
+      "host": "www.ibm.com",
+      "label": "ベンダー発表 (www.ibm.com)"
+    },
+    {
       "kind": "detail",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128877",
       "host": "nvd.nist.gov",
       "label": "NVD CVE-2026-128877"
-    },
-    {
-      "kind": "reference",
-      "url": "https://www.ibm.com/support/pages/node/7297616",
-      "host": "www.ibm.com",
-      "label": "www.ibm.com"
     }
   ],
   "publishedAt": "2026-12-03T03:18:43.697Z",
-  "updatedAt": "2026-12-03T03:18:43.800Z",
+  "updatedAt": "2026-12-07T14:52:59.077Z",
   "firstSeenAt": "2026-12-03T21:58:32.658Z",
   "week": "2026-W49"
 }
@@ -50,5 +52,5 @@ IBM Langflow OSS 1\.0\.0 through 1\.13\.0 agentic MCP endpoint uses an internal 
 
 ## リンク
 
+- [ベンダー発表 \(www\.ibm\.com\)](<https://www.ibm.com/support/pages/node/7297616>)
 - [NVD CVE\-2026\-128877](<https://nvd.nist.gov/vuln/detail/CVE-2026-128877>)
-- [www\.ibm\.com](<https://www.ibm.com/support/pages/node/7297616>)
