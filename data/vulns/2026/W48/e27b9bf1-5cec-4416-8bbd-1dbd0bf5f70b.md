@@ -6,7 +6,7 @@
   ],
   "title": "A vulnerability was determined in Panabit Smart Application Gateway TANGr7p10.",
   "summary": "A vulnerability was determined in Panabit Smart Application Gateway TANGr7p10. The affected element is the function add_crontab of the file admin/cgi-bin/sac/ajax_sac_crontab of the component SAC. Executing a manipulation of the argument cmd can lead to code injection. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.9,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
@@ -58,11 +58,12 @@
   "publishedAt": "2026-11-24T19:18:14.237Z",
   "updatedAt": "2026-11-27T17:17:42.470Z",
   "firstSeenAt": "2026-11-25T05:13:17.065Z",
-  "week": "2026-W48"
+  "week": "2026-W48",
+  "titleJa": "Panabit Smart Application Gateway TANGroup10で脆弱性が決定された。"
 }
 ---
 
-# A vulnerability was determined in Panabit Smart Application Gateway TANGr7p10\.
+# Panabit Smart Application Gateway TANGroup10で脆弱性が決定された。
 
 - **ID**: CVE\-2026\-135794
 - **危険度**: Critical（緊急） (CVSS 9.9)

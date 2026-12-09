@@ -31,10 +31,16 @@
       "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-273",
       "host": "fortiguard.fortinet.com",
       "label": "fortiguard.fortinet.com"
+    },
+    {
+      "kind": "reference",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-651988.html",
+      "host": "cert-portal.siemens.com",
+      "label": "cert-portal.siemens.com"
     }
   ],
   "publishedAt": "2026-11-11T22:17:26.200Z",
-  "updatedAt": "2026-11-16T19:17:31.307Z",
+  "updatedAt": "2026-12-08T13:19:01.813Z",
   "firstSeenAt": "2026-11-17T04:56:36.770Z",
   "week": "2026-W46"
 }
@@ -58,3 +64,4 @@ A missing authentication for critical function vulnerability in Fortinet FortiOS
 
 - [NVD CVE\-2026\-126259](<https://nvd.nist.gov/vuln/detail/CVE-2026-126259>)
 - [fortiguard\.fortinet\.com](<https://fortiguard.fortinet.com/psirt/FG-IR-26-273>)
+- [cert\-portal\.siemens\.com](<https://cert-portal.siemens.com/productcert/html/ssa-651988.html>)
