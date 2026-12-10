@@ -6,6 +6,8 @@
   ],
   "title": "A vulnerability was determined in D-Link DIR-505 1.10B02.",
   "summary": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
+  "titleJa": "D-Link DIR-505 1.10B02 で脆弱性が決定された。",
+  "summaryJa": "D-Link DIR-505 1.10B02 で脆弱性が決定された。。。影響を受ける要素は、コンポーネント Web UI の filewebfile_cgi.cgi の get_input_entry 関数です。操作を実行すると、スタックベースのバッファオーバーフローが発生する。が実行される。がが # である。",
   "translation": "machine",
   "severity": "critical",
   "cvssScore": 10,
@@ -56,11 +58,9 @@
     }
   ],
   "publishedAt": "2026-12-04T21:17:56.150Z",
-  "updatedAt": "2026-12-04T21:17:56.377Z",
+  "updatedAt": "2026-12-10T00:18:46.597Z",
   "firstSeenAt": "2026-12-05T04:03:33.177Z",
-  "week": "2026-W49",
-  "titleJa": "D-Link DIR-505 1.10B02 で脆弱性が決定された。",
-  "summaryJa": "D-Link DIR-505 1.10B02 で脆弱性が決定された。。。影響を受ける要素は、コンポーネント Web UI の filewebfile_cgi.cgi の get_input_entry 関数です。操作を実行すると、スタックベースのバッファオーバーフローが発生する。が実行される。がが # である。"
+  "week": "2026-W49"
 }
 ---
 

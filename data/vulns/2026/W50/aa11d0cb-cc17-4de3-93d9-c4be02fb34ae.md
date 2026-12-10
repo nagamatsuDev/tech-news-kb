@@ -22,7 +22,19 @@
   "links": [
     {
       "kind": "vendor",
-      "url": "https://access.redhat.com/security/cve/CVE-2026-141373",
+      "url": "https://access.redhat.com/errata/RHSA-2026:108005",
+      "host": "access.redhat.com",
+      "label": "ベンダー発表 (access.redhat.com)"
+    },
+    {
+      "kind": "vendor",
+      "url": "https://access.redhat.com/errata/RHSA-2026:108659",
+      "host": "access.redhat.com",
+      "label": "ベンダー発表 (access.redhat.com)"
+    },
+    {
+      "kind": "vendor",
+      "url": "https://access.redhat.com/errata/RHSA-2026:108660",
       "host": "access.redhat.com",
       "label": "ベンダー発表 (access.redhat.com)"
     },
@@ -40,7 +52,7 @@
     }
   ],
   "publishedAt": "2026-12-08T18:23:11.400Z",
-  "updatedAt": "2026-12-08T20:18:04.007Z",
+  "updatedAt": "2026-12-09T16:16:44.160Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
   "week": "2026-W50"
 }
@@ -62,6 +74,8 @@ A flaw was found in Red Hat OpenShift's Operator Lifecycle Manager\. The k8s\.io
 
 ## リンク
 
-- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/security/cve/CVE-2026-141373>)
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:108005>)
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:108659>)
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:108660>)
 - [NVD CVE\-2026\-141373](<https://nvd.nist.gov/vuln/detail/CVE-2026-141373>)
 - [bugzilla\.redhat\.com](<https://bugzilla.redhat.com/show_bug.cgi?id=2588060>)
