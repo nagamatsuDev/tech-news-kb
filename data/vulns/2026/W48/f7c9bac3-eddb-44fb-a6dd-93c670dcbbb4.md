@@ -6,7 +6,7 @@
   ],
   "title": "Deserialization of Untrusted Data vulnerability in Nitramix Revertix &#8211; Backup, Migration, Staging &amp; Clone revertix allows Objec...",
   "summary": "Deserialization of Untrusted Data vulnerability in Nitramix Revertix &#8211; Backup, Migration, Staging &amp; Clone revertix allows Object Injection.This issue affects Revertix &#8211; Backup, Migration, Staging &amp; Clone: from n/a through 1.0.3.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -34,15 +34,21 @@
   "publishedAt": "2026-11-27T14:17:03.373Z",
   "updatedAt": "2026-12-01T20:18:31.220Z",
   "firstSeenAt": "2026-11-28T04:29:51.467Z",
-  "week": "2026-W48"
+  "week": "2026-W48",
+  "titleJa": "Nitramix Revertix&#8211; バックアップ、マイグレーション、ステージング、クローンの逆転により、信頼性のないデータの脆弱性をデシリアライズできます。",
+  "summaryJa": "Nitramix Revertix&#8211; バックアップ、マイグレーション、ステージング、クローンの逆転はオブジェクト注入を可能にする。この問題はRevertix&#8211; バックアップ、マイグレーション、ステージング、クローンに影響する。"
 }
 ---
 
-# Deserialization of Untrusted Data vulnerability in Nitramix Revertix &amp;\#8211; Backup, Migration, Staging &amp;amp; Clone revertix allows Objec\.\.\.
+# Nitramix Revertix&amp;\#8211; バックアップ、マイグレーション、ステージング、クローンの逆転により、信頼性のないデータの脆弱性をデシリアライズできます。
 
 - **ID**: CVE\-2026\-134994
 - **危険度**: Critical（緊急） (CVSS 9.8)
 - **公開**: 2026-11-27
+
+## 概要（機械翻訳）
+
+Nitramix Revertix&amp;\#8211; バックアップ、マイグレーション、ステージング、クローンの逆転はオブジェクト注入を可能にする。この問題はRevertix&amp;\#8211; バックアップ、マイグレーション、ステージング、クローンに影響する。
 
 ## 原文
 

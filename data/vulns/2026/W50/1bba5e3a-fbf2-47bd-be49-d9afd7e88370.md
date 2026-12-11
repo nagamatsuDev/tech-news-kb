@@ -14,7 +14,9 @@
     "Android"
   ],
   "languages": [],
-  "products": [],
+  "products": [
+    "google chrome"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -40,7 +42,7 @@
     }
   ],
   "publishedAt": "2026-12-09T07:23:12.550Z",
-  "updatedAt": "2026-12-09T15:18:51.747Z",
+  "updatedAt": "2026-12-10T20:54:31.513Z",
   "firstSeenAt": "2026-12-10T11:02:15.863Z",
   "week": "2026-W50"
 }
