@@ -2,6 +2,7 @@
 {
   "uuid": "b9abf03d-551c-4df4-863c-de3fa65bb8ab",
   "ids": [
+    "CVE-2026-149038",
     "GHSA-vwcw-r26r-22cc"
   ],
   "title": "Delegated django CMS administrators can take over superuser accounts",
@@ -21,16 +22,11 @@
       "name": "django-cms",
       "vulnerableRange": ">= 3.0, < 5.0.10",
       "fixedVersion": "5.0.10"
-    },
-    {
-      "ecosystem": "PyPI",
-      "name": "django-cms",
-      "vulnerableRange": ">= 5.1.0, < 5.1.1",
-      "fixedVersion": "5.1.1"
     }
   ],
   "sources": [
-    "ghsa"
+    "ghsa",
+    "nvd"
   ],
   "links": [
     {
@@ -41,13 +37,31 @@
     },
     {
       "kind": "detail",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149038",
+      "host": "nvd.nist.gov",
+      "label": "NVD CVE-2026-149038"
+    },
+    {
+      "kind": "detail",
       "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
       "host": "github.com",
       "label": "GitHub Advisory GHSA-vwcw-r26r-22cc"
     },
     {
       "kind": "patch",
+      "url": "https://github.com/django-cms/django-cms/commit/190b435c02f52550590379f5dd3f256eceff6aae",
+      "host": "github.com",
+      "label": "修正 (github.com)"
+    },
+    {
+      "kind": "patch",
       "url": "https://github.com/django-cms/django-cms/commit/be0baa565572d82ca1290b22bb3ad5eb8129a347",
+      "host": "github.com",
+      "label": "修正 (github.com)"
+    },
+    {
+      "kind": "patch",
+      "url": "https://github.com/django-cms/django-cms/pull/8758",
       "host": "github.com",
       "label": "修正 (github.com)"
     },
@@ -65,7 +79,7 @@
     }
   ],
   "publishedAt": "2026-12-09T00:46:30Z",
-  "updatedAt": "2026-12-09T00:46:33Z",
+  "updatedAt": "2026-12-11T22:18:18.767Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
   "week": "2026-W50"
 }
@@ -73,10 +87,10 @@
 
 # Delegated django CMS administrators can take over superuser accounts
 
-- **ID**: GHSA\-vwcw\-r26r\-22cc
+- **ID**: CVE\-2026\-149038 / GHSA\-vwcw\-r26r\-22cc
 - **危険度**: High（重要） (CVSS 7.2)
 - **言語**: Python
-- **パッケージ**: PyPI/django\-cms &gt;\= 3\.0, &lt; 5\.0\.10 → 5\.0\.10, PyPI/django\-cms &gt;\= 5\.1\.0, &lt; 5\.1\.1 → 5\.1\.1
+- **パッケージ**: PyPI/django\-cms &gt;\= 3\.0, &lt; 5\.0\.10 → 5\.0\.10
 - **公開**: 2026-12-09
 
 ## 原文
@@ -86,7 +100,10 @@
 ## リンク
 
 - [ベンダー発表 \(github\.com\)](<https://github.com/django-cms/django-cms/security/advisories/GHSA-vwcw-r26r-22cc>)
+- [NVD CVE\-2026\-149038](<https://nvd.nist.gov/vuln/detail/CVE-2026-149038>)
 - [GitHub Advisory GHSA\-vwcw\-r26r\-22cc](<https://github.com/advisories/GHSA-vwcw-r26r-22cc>)
+- [修正 \(github\.com\)](<https://github.com/django-cms/django-cms/commit/190b435c02f52550590379f5dd3f256eceff6aae>)
 - [修正 \(github\.com\)](<https://github.com/django-cms/django-cms/commit/be0baa565572d82ca1290b22bb3ad5eb8129a347>)
+- [修正 \(github\.com\)](<https://github.com/django-cms/django-cms/pull/8758>)
 - [github\.com](<https://github.com/django-cms/django-cms/releases/tag/5.0.10>)
 - [github\.com](<https://github.com/django-cms/django-cms/releases/tag/5.1.1>)
