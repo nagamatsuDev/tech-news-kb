@@ -6,7 +6,7 @@
   ],
   "title": "Sandbox escape due to use-after-free in the Networking: HTTP component.",
   "summary": "Sandbox escape due to use-after-free in the Networking: HTTP component. This vulnerability was fixed in Firefox 161 and Thunderbird 161.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.6,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
@@ -46,15 +46,21 @@
   "publishedAt": "2026-11-24T14:18:13.210Z",
   "updatedAt": "2026-11-24T19:03:19.920Z",
   "firstSeenAt": "2026-11-25T05:13:17.065Z",
-  "week": "2026-W48"
+  "week": "2026-W48",
+  "titleJa": "SandboxはNetworking: HTTPコンポーネントの使用後フリーのためエスケープされる。",
+  "summaryJa": "SandboxはNetworking: HTTPコンポーネントで使用後フリーのためエスケープされる。この脆弱性はFirefox 161およびThunderbird 161で修正された。"
 }
 ---
 
-# Sandbox escape due to use\-after\-free in the Networking\: HTTP component\.
+# SandboxはNetworking\: HTTPコンポーネントの使用後フリーのためエスケープされる。
 
 - **ID**: CVE\-2026\-135582
 - **危険度**: Critical（緊急） (CVSS 9.6)
 - **公開**: 2026-11-24
+
+## 概要（機械翻訳）
+
+SandboxはNetworking\: HTTPコンポーネントで使用後フリーのためエスケープされる。この脆弱性はFirefox 161およびThunderbird 161で修正された。
 
 ## 原文
 

@@ -6,7 +6,7 @@
   ],
   "title": "Use after free in Selection in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbit...",
   "summary": "Use after free in Selection in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.6,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
@@ -42,16 +42,22 @@
   "publishedAt": "2026-12-09T07:21:40.110Z",
   "updatedAt": "2026-12-09T07:21:40.253Z",
   "firstSeenAt": "2026-12-10T11:02:15.863Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "Android上のGoogle Chromeで、リモート攻撃者がHbit.jsを実行する可能性がある158.0.8127.107の前に、無料で使用した。",
+  "summaryJa": "Android上でGoogle Chrome上で無償で使用したあと、158.0.8127.107でリモートアタッカーは、グラフ化されたHTMLページを介してサンドボックス外でHgbitrsaryコードを実行することができる。(クロムのセキュリティの重大度:高)はは  はは  は  はは"
 }
 ---
 
-# Use after free in Selection in Google Chrome on on Android prior to 158\.0\.8127\.107 allowed a remote attacker to potentially execute arbit\.\.\.
+# Android上のGoogle Chromeで、リモート攻撃者がHbit\.jsを実行する可能性がある158\.0\.8127\.107の前に、無料で使用した。
 
 - **ID**: CVE\-2026\-141805
 - **危険度**: Critical（緊急） (CVSS 9.6)
 - **OS**: Android
 - **公開**: 2026-12-09
+
+## 概要（機械翻訳）
+
+Android上でGoogle Chrome上で無償で使用したあと、158\.0\.8127\.107でリモートアタッカーは、グラフ化されたHTMLページを介してサンドボックス外でHgbitrsaryコードを実行することができる。\(クロムのセキュリティの重大度\:高\)はは  はは  は  はは
 
 ## 原文
 

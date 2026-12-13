@@ -6,7 +6,7 @@
   ],
   "title": "compose-farm 0.19.0 before 1.22.0 contains a cross-site WebSocket hijacking and cross-site request forgery vulnerability because its unau...",
   "summary": "compose-farm 0.19.0 before 1.22.0 contains a cross-site WebSocket hijacking and cross-site request forgery vulnerability because its unauthenticated web UI performs no Origin validation. Malicious websites visited by users can open /ws/shell/{host} or /ws/exec sockets, or abuse unquoted service parameters and PUT /api/console/file, to execute commands on all managed hosts.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.6,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
@@ -70,15 +70,21 @@
   "publishedAt": "2026-11-24T17:18:46.180Z",
   "updatedAt": "2026-12-04T18:44:01.470Z",
   "firstSeenAt": "2026-11-25T05:13:17.065Z",
-  "week": "2026-W48"
+  "week": "2026-W48",
+  "titleJa": "compose-farm 0.19.0 before 1.22.0には、クロスサイトWebSocketハイジャックとクロスサイトリクエストの偽造脆弱性が含まれている。",
+  "summaryJa": "compose-farm 0.19.0 before 1.22.0には、認証されていないWeb UIがオリジン検証を実行しないため、クロスサイトWebSocketハイジャックとクロスサイトリクエストの偽造脆弱性が含まれている。......コード コード #ユーザがアクセスした悪質なWebサイトは、 /ws/shell/{host} や /ws/exec ソケットを開くか、引用しないサービスパラメータや PUT /api/console/file を悪用して、管理されたすべてのホストでコマンドを実行することができる。。"
 }
 ---
 
-# compose\-farm 0\.19\.0 before 1\.22\.0 contains a cross\-site WebSocket hijacking and cross\-site request forgery vulnerability because its unau\.\.\.
+# compose\-farm 0\.19\.0 before 1\.22\.0には、クロスサイトWebSocketハイジャックとクロスサイトリクエストの偽造脆弱性が含まれている。
 
 - **ID**: CVE\-2026\-136184
 - **危険度**: Critical（緊急） (CVSS 9.6)
 - **公開**: 2026-11-24
+
+## 概要（機械翻訳）
+
+compose\-farm 0\.19\.0 before 1\.22\.0には、認証されていないWeb UIがオリジン検証を実行しないため、クロスサイトWebSocketハイジャックとクロスサイトリクエストの偽造脆弱性が含まれている。\.\.\.\.\.\.コード コード \#ユーザがアクセスした悪質なWebサイトは、 /ws/shell/\{host\} や /ws/exec ソケットを開くか、引用しないサービスパラメータや PUT /api/console/file を悪用して、管理されたすべてのホストでコマンドを実行することができる。。
 
 ## 原文
 
