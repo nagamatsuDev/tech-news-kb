@@ -12,7 +12,9 @@
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "microsoft sharepoint server"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -32,7 +34,7 @@
     }
   ],
   "publishedAt": "2026-12-08T18:21:39.800Z",
-  "updatedAt": "2026-12-08T21:20:24.450Z",
+  "updatedAt": "2026-12-15T13:10:43.867Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
   "week": "2026-W50"
 }
