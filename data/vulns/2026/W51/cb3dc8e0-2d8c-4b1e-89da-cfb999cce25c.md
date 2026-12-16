@@ -6,7 +6,9 @@
   ],
   "title": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5.",
   "summary": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
-  "translation": "none",
+  "titleJa": "ホストヘッダー注入脆弱性による認証バイパスは、HXバージョン10.0.5に存在する。",
+  "summaryJa": "HXバージョン10.0.5には、ホストヘッダー注入脆弱性による認証バイパスが存在する。攻撃者が保護された情報を得る。攻撃は攻撃者へと引き起こす。",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.2,
   "cvssVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -38,11 +40,15 @@
 }
 ---
 
-# An authentication bypass via host header injection vulnerability, exists in HX version 10\.0\.5\.
+# ホストヘッダー注入脆弱性による認証バイパスは、HXバージョン10\.0\.5に存在する。
 
 - **ID**: CVE\-2026\-107101
 - **危険度**: Critical（緊急） (CVSS 9.2)
 - **公開**: 2026-12-14
+
+## 概要（機械翻訳）
+
+HXバージョン10\.0\.5には、ホストヘッダー注入脆弱性による認証バイパスが存在する。攻撃者が保護された情報を得る。攻撃は攻撃者へと引き起こす。
 
 ## 原文
 

@@ -5,8 +5,8 @@
     "CVE-2026-149038",
     "GHSA-vwcw-r26r-22cc"
   ],
-  "title": "Delegated django CMS administrators can take over superuser accounts",
-  "summary": "## Summary When the CMS permission system is enabled (`CMS_PERMISSION = True`), a staff user who has been delegated user management rights can change the password of a **superuser** account through the \"Users (page)\" admin, and then log in as that superuser. This converts a scoped, delegated administrator into a full site administrator. ## Details django-cms builds a delegation hierarchy on top of Django's admin. `PageUserAdmin` restricts what a delegated administrator may see and do to the set of *subordinate* users returned by `cms.utils.permissions.get_subordinate_users()`. That function ha",
+  "title": "django CMS is an easy-to-use and developer-friendly enterprise content management system powered by Django.",
+  "summary": "django CMS is an easy-to-use and developer-friendly enterprise content management system powered by Django. From 3.0 until 5.0.10 and 5.1.1, with CMS_PERMISSION = True, an authenticated staff user holding cms.change_pageuser and GlobalPagePermission(can_change_permissions=True), or an equivalent PagePermission above the target's level, can manage a superuser account registered as a PageUser. In cms/utils/permissions.py, get_subordinate_users() includes superusers in the delegated administrator's subordinate queryset, including when ROOT_USER_LEVEL returns all users. PageUserAdmin in cms/admin/useradmin.py consequently allows the superuser to be resolved for user management. Although the edit form makes is_superuser read-only for non-superusers, the separate UserAdmin.user_change_password() endpoint relies on has_change_permission() and allows the delegated administrator to reset the superuser's password and take over the account. The same authorization error permits changing the victim's username or email address, enabling another takeover route through password reset. Accounts created only with createsuperuser and not registered as PageUser rows are not exposed. Successful exploitation grants full Django administration over CMS content and other registered applications, affecting confidentiality, integrity and availability. This issue is fixed in 5.0.10 and 5.1.1.",
   "translation": "none",
   "severity": "high",
   "cvssScore": 7.2,
@@ -16,14 +16,7 @@
     "Python"
   ],
   "products": [],
-  "packages": [
-    {
-      "ecosystem": "PyPI",
-      "name": "django-cms",
-      "vulnerableRange": ">= 3.0, < 5.0.10",
-      "fixedVersion": "5.0.10"
-    }
-  ],
+  "packages": [],
   "sources": [
     "ghsa",
     "nvd"
@@ -79,23 +72,22 @@
     }
   ],
   "publishedAt": "2026-12-09T00:46:30Z",
-  "updatedAt": "2026-12-11T22:18:18.767Z",
+  "updatedAt": "2026-12-16T04:17:48.070Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
   "week": "2026-W50"
 }
 ---
 
-# Delegated django CMS administrators can take over superuser accounts
+# django CMS is an easy\-to\-use and developer\-friendly enterprise content management system powered by Django\.
 
 - **ID**: CVE\-2026\-149038 / GHSA\-vwcw\-r26r\-22cc
 - **危険度**: High（重要） (CVSS 7.2)
 - **言語**: Python
-- **パッケージ**: PyPI/django\-cms &gt;\= 3\.0, &lt; 5\.0\.10 → 5\.0\.10
 - **公開**: 2026-12-09
 
 ## 原文
 
-\#\# Summary When the CMS permission system is enabled \(\`CMS\_PERMISSION \= True\`\), a staff user who has been delegated user management rights can change the password of a \*\*superuser\*\* account through the "Users \(page\)" admin, and then log in as that superuser\. This converts a scoped, delegated administrator into a full site administrator\. \#\# Details django\-cms builds a delegation hierarchy on top of Django's admin\. \`PageUserAdmin\` restricts what a delegated administrator may see and do to the set of \*subordinate\* users returned by \`cms\.utils\.permissions\.get\_subordinate\_users\(\)\`\. That function ha
+django CMS is an easy\-to\-use and developer\-friendly enterprise content management system powered by Django\. From 3\.0 until 5\.0\.10 and 5\.1\.1, with CMS\_PERMISSION \= True, an authenticated staff user holding cms\.change\_pageuser and GlobalPagePermission\(can\_change\_permissions\=True\), or an equivalent PagePermission above the target's level, can manage a superuser account registered as a PageUser\. In cms/utils/permissions\.py, get\_subordinate\_users\(\) includes superusers in the delegated administrator's subordinate queryset, including when ROOT\_USER\_LEVEL returns all users\. PageUserAdmin in cms/admin/useradmin\.py consequently allows the superuser to be resolved for user management\. Although the edit form makes is\_superuser read\-only for non\-superusers, the separate UserAdmin\.user\_change\_password\(\) endpoint relies on has\_change\_permission\(\) and allows the delegated administrator to reset the superuser's password and take over the account\. The same authorization error permits changing the victim's username or email address, enabling another takeover route through password reset\. Accounts created only with createsuperuser and not registered as PageUser rows are not exposed\. Successful exploitation grants full Django administration over CMS content and other registered applications, affecting confidentiality, integrity and availability\. This issue is fixed in 5\.0\.10 and 5\.1\.1\.
 
 ## リンク
 

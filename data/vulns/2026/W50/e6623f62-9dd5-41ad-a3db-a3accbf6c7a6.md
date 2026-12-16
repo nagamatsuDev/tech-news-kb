@@ -41,10 +41,16 @@
       "url": "https://kb.cert.org/vuls/id/368168",
       "host": "kb.cert.org",
       "label": "kb.cert.org"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.kb.cert.org/vuls/id/368168",
+      "host": "www.kb.cert.org",
+      "label": "www.kb.cert.org"
     }
   ],
   "publishedAt": "2026-12-07T16:18:01.603Z",
-  "updatedAt": "2026-12-15T15:17:59.717Z",
+  "updatedAt": "2026-12-15T17:17:49.413Z",
   "firstSeenAt": "2026-12-11T11:54:48.920Z",
   "week": "2026-W50"
 }
@@ -66,3 +72,4 @@ In Adtran's SmartOS \(from version 10\.8\.4\.1 to 26\.6\.10\.1\), multiple JSON\
 - [daumega\.github\.io](<https://daumega.github.io/reader.html?file=writeups%2F202612_cve-2026-132192.txt>)
 - [github\.com](<https://github.com/rileytheriault/smartos-vulnerabilities>)
 - [kb\.cert\.org](<https://kb.cert.org/vuls/id/368168>)
+- [www\.kb\.cert\.org](<https://www.kb.cert.org/vuls/id/368168>)

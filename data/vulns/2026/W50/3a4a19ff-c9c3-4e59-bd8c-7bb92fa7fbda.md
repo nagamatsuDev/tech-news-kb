@@ -6,6 +6,8 @@
   ],
   "title": "Joomla Extension - extensionsforjoomla.com - Unauthenticated unrestricted file upload in custom fields in VikAppointments extension 1.0.0...",
   "summary": "Joomla Extension - extensionsforjoomla.com - Unauthenticated unrestricted file upload in custom fields in VikAppointments extension 1.0.0-1.7.11 - The file upload custom field in the booking form and the order fields update task did not block dangerous file extensions, allowing unauthenticated users to upload executable files when the allowed extensions are configured permissively.",
+  "titleJa": "Joomla Extension -joomla.com用の拡張 - VikAppointments拡張子1.0.0.0.1.4.4.1.4.4.1.4.4.4.1.4.4.1.4.4.1.4.4.4.4.4.4.4.4.",
+  "summaryJa": "Joomla Extension - joomla.com用の拡張子 - VikAppointments拡張子 1.0.0-1.7.11のカスタムフィールドでの無制限な無制限なファイルのアップロード - 予約フォームおよび注文フィールドのカスタムフィールドをアップロードすると、タスクが危険なファイル拡張子をブロックせず、許可された拡張子が許容されるときに認証されていないユーザが実行可能ファイルをアップロードできるようにする。",
   "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.5,
@@ -40,11 +42,9 @@
     }
   ],
   "publishedAt": "2026-12-10T10:17:30.667Z",
-  "updatedAt": "2026-12-10T10:17:30.667Z",
+  "updatedAt": "2026-12-15T20:20:30.897Z",
   "firstSeenAt": "2026-12-10T11:02:15.863Z",
-  "week": "2026-W50",
-  "titleJa": "Joomla Extension -joomla.com用の拡張 - VikAppointments拡張子1.0.0.0.1.4.4.1.4.4.1.4.4.4.1.4.4.1.4.4.1.4.4.4.4.4.4.4.4.",
-  "summaryJa": "Joomla Extension - joomla.com用の拡張子 - VikAppointments拡張子 1.0.0-1.7.11のカスタムフィールドでの無制限な無制限なファイルのアップロード - 予約フォームおよび注文フィールドのカスタムフィールドをアップロードすると、タスクが危険なファイル拡張子をブロックせず、許可された拡張子が許容されるときに認証されていないユーザが実行可能ファイルをアップロードできるようにする。"
+  "week": "2026-W50"
 }
 ---
 

@@ -6,7 +6,7 @@
   ],
   "title": "N-able N-central before 2026.4.1 HF3 uses a predictable credential to authenticate appliances to an agent-facing API.",
   "summary": "N-able N-central before 2026.4.1 HF3 uses a predictable credential to authenticate appliances to an agent-facing API. A remote, unauthenticated attacker who knows or guesses an appliance identifier can obtain a valid appliance token and session and impersonate that appliance.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.3,
   "cvssVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -34,15 +34,21 @@
   "publishedAt": "2026-11-17T11:17:26.110Z",
   "updatedAt": "2026-11-18T05:19:05.597Z",
   "firstSeenAt": "2026-11-18T04:00:41.687Z",
-  "week": "2026-W47"
+  "week": "2026-W47",
+  "titleJa": "2026.4.1 HF3以前のN-able N-centralは、予測可能なクレデンシャルを使用して、エージェントが直面するAPIへのアプライアンスを認証する。",
+  "summaryJa": "2026.4.1 HF3以前のN-able N-centralは、予測可能な認証を使用してエージェント対応APIへのアプライアンスを認証する。装置識別子を知ってるか、確認していない遠隔の攻撃者は、有効な装置トークンとセッションを取得し、その装置を偽装することができる。"
 }
 ---
 
-# N\-able N\-central before 2026\.4\.1 HF3 uses a predictable credential to authenticate appliances to an agent\-facing API\.
+# 2026\.4\.1 HF3以前のN\-able N\-centralは、予測可能なクレデンシャルを使用して、エージェントが直面するAPIへのアプライアンスを認証する。
 
 - **ID**: CVE\-2026\-129272
 - **危険度**: Critical（緊急） (CVSS 9.3)
 - **公開**: 2026-11-17
+
+## 概要（機械翻訳）
+
+2026\.4\.1 HF3以前のN\-able N\-centralは、予測可能な認証を使用してエージェント対応APIへのアプライアンスを認証する。装置識別子を知ってるか、確認していない遠隔の攻撃者は、有効な装置トークンとセッションを取得し、その装置を偽装することができる。
 
 ## 原文
 

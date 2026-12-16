@@ -53,10 +53,16 @@
       "url": "https://gitlab.gnome.org/GNOME/evince/-/issues/2153",
       "host": "gitlab.gnome.org",
       "label": "gitlab.gnome.org"
+    },
+    {
+      "kind": "reference",
+      "url": "https://gitlab.gnome.org/GNOME/evince/-/work_items/2153",
+      "host": "gitlab.gnome.org",
+      "label": "gitlab.gnome.org"
     }
   ],
   "publishedAt": "2026-12-14T12:17:46.917Z",
-  "updatedAt": "2026-12-14T12:17:47.067Z",
+  "updatedAt": "2026-12-15T20:21:18.100Z",
   "firstSeenAt": "2026-12-15T16:24:02.368Z",
   "week": "2026-W51"
 }
@@ -80,3 +86,4 @@ A flaw was found in Evince\. The incomplete fix for CVE\-2026\-46529 quoted atta
 - [download\.gnome\.org](<https://download.gnome.org/sources/evince/48/evince-48.5.news>)
 - [gitlab\.gnome\.org](<https://gitlab.gnome.org/GNOME/evince/-/commit/cf6dfa30d>)
 - [gitlab\.gnome\.org](<https://gitlab.gnome.org/GNOME/evince/-/issues/2153>)
+- [gitlab\.gnome\.org](<https://gitlab.gnome.org/GNOME/evince/-/work_items/2153>)
