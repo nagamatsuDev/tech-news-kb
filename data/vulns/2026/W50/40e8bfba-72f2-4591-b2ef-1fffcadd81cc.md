@@ -12,7 +12,9 @@
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "microsoft visual studio code"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -32,7 +34,7 @@
     }
   ],
   "publishedAt": "2026-12-08T18:23:10.957Z",
-  "updatedAt": "2026-12-08T20:18:03.860Z",
+  "updatedAt": "2026-12-16T16:01:17.987Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
   "week": "2026-W50"
 }

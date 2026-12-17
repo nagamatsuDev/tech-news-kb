@@ -12,7 +12,12 @@
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "microsoft 365 apps",
+    "microsoft microsoft 365",
+    "microsoft office 2021",
+    "microsoft office 2024"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -32,7 +37,7 @@
     }
   ],
   "publishedAt": "2026-12-08T18:23:16.867Z",
-  "updatedAt": "2026-12-08T20:18:15.060Z",
+  "updatedAt": "2026-12-16T17:11:06.067Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
   "week": "2026-W50"
 }

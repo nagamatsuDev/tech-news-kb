@@ -5,7 +5,7 @@
     "CVE-2026-145396"
   ],
   "title": "An integer overflow was addressed with improved input validation.",
-  "summary": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections.",
+  "summary": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections.",
   "translation": "none",
   "severity": "high",
   "cvssScore": 7.4,
@@ -47,7 +47,7 @@
     }
   ],
   "publishedAt": "2026-12-14T22:18:53.703Z",
-  "updatedAt": "2026-12-14T22:18:53.847Z",
+  "updatedAt": "2026-12-17T00:18:39.450Z",
   "firstSeenAt": "2026-12-15T16:24:02.368Z",
   "week": "2026-W51"
 }
@@ -62,7 +62,7 @@
 
 ## 原文
 
-An integer overflow was addressed with improved input validation\. This issue is fixed in HomeView Software Version 27\.3, iOS 26\.7\.4 and iPadOS 26\.7\.4, iOS 27\.3 and iPadOS 27\.3, macOS Golden Gate 27\.3, macOS Sequoia 15\.8\.4, macOS Tahoe 26\.7\.4, tvOS 27\.3, visionOS 27\.3, watchOS 27\.3\. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections\.
+An integer overflow was addressed with improved input validation\. This issue is fixed in HomeView Software Version 27\.3, iOS 27\.3 and iPadOS 27\.3, iPadOS 26\.7\.4, macOS Golden Gate 27\.3, macOS Sequoia 15\.8\.4, macOS Tahoe 26\.7\.4, tvOS 27\.3, visionOS 27\.3, watchOS 27\.3\. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections\.
 
 ## リンク
 

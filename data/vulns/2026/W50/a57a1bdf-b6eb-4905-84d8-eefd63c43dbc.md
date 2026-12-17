@@ -6,6 +6,8 @@
   ],
   "title": "Use after free in Selection in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbit...",
   "summary": "Use after free in Selection in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+  "titleJa": "Android上のGoogle Chromeで、リモート攻撃者がHbit.jsを実行する可能性がある158.0.8127.107の前に、無料で使用した。",
+  "summaryJa": "Android上でGoogle Chrome上で無償で使用したあと、158.0.8127.107でリモートアタッカーは、グラフ化されたHTMLページを介してサンドボックス外でHgbitrsaryコードを実行することができる。(クロムのセキュリティの重大度:高)はは  はは  は  はは",
   "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.6,
@@ -14,7 +16,9 @@
     "Android"
   ],
   "languages": [],
-  "products": [],
+  "products": [
+    "google chrome"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -40,11 +44,9 @@
     }
   ],
   "publishedAt": "2026-12-09T07:21:40.110Z",
-  "updatedAt": "2026-12-09T07:21:40.253Z",
+  "updatedAt": "2026-12-16T21:12:50.503Z",
   "firstSeenAt": "2026-12-10T11:02:15.863Z",
-  "week": "2026-W50",
-  "titleJa": "Android上のGoogle Chromeで、リモート攻撃者がHbit.jsを実行する可能性がある158.0.8127.107の前に、無料で使用した。",
-  "summaryJa": "Android上でGoogle Chrome上で無償で使用したあと、158.0.8127.107でリモートアタッカーは、グラフ化されたHTMLページを介してサンドボックス外でHgbitrsaryコードを実行することができる。(クロムのセキュリティの重大度:高)はは  はは  は  はは"
+  "week": "2026-W50"
 }
 ---
 
