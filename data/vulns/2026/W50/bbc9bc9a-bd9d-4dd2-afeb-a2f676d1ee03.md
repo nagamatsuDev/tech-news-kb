@@ -6,7 +6,7 @@
   ],
   "title": "A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications.",
   "summary": "A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications. The issue occurs when the system incorrectly merges different security policies for the same web path, causing it to ignore required authentication rules in favor of public access rules. An unauthenticated attacker could exploit this to bypass security protections and access restricted parts of the application.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.1,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
@@ -52,15 +52,21 @@
   "publishedAt": "2026-12-11T17:20:33.157Z",
   "updatedAt": "2026-12-16T03:17:48.953Z",
   "firstSeenAt": "2026-12-12T12:07:09.979Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "欠陥はQuarkus HTTPセキュリティコンポーネントに見出され、Webアプリケーションへのアクセス管理に使われている。",
+  "summaryJa": "欠陥はQuarkus HTTPセキュリティコンポーネントに見出され、Webアプリケーションへのアクセス管理に使用されている。は、Webアプリケーションへのアクセス管理に利用される。この問題は、システムが同じWebパスに対して異なるセキュリティポリシーを誤ってマージし、パブリックアクセス規則に好意的な要求された認証規則を無視した場合に発生する。認証されていない攻撃者は、セキュリティ保護を回避し、アプリケーションの制限された部分にアクセスするためにこれを利用することができる。。"
 }
 ---
 
-# A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications\.
+# 欠陥はQuarkus HTTPセキュリティコンポーネントに見出され、Webアプリケーションへのアクセス管理に使われている。
 
 - **ID**: CVE\-2026\-121840
 - **危険度**: Critical（緊急） (CVSS 9.1)
 - **公開**: 2026-12-11
+
+## 概要（機械翻訳）
+
+欠陥はQuarkus HTTPセキュリティコンポーネントに見出され、Webアプリケーションへのアクセス管理に使用されている。は、Webアプリケーションへのアクセス管理に利用される。この問題は、システムが同じWebパスに対して異なるセキュリティポリシーを誤ってマージし、パブリックアクセス規則に好意的な要求された認証規則を無視した場合に発生する。認証されていない攻撃者は、セキュリティ保護を回避し、アプリケーションの制限された部分にアクセスするためにこれを利用することができる。。
 
 ## 原文
 

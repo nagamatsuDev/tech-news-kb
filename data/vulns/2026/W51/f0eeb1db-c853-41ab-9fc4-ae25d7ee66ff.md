@@ -47,10 +47,16 @@
       "url": "https://www.vulncheck.com/advisories/nomarch-through-1.4-out-of-bounds-write-via-convert-lzw-dynamic-maxstr",
       "host": "www.vulncheck.com",
       "label": "www.vulncheck.com"
+    },
+    {
+      "kind": "reference",
+      "url": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157860",
+      "host": "bugs.debian.org",
+      "label": "bugs.debian.org"
     }
   ],
   "publishedAt": "2026-12-16T18:19:20.327Z",
-  "updatedAt": "2026-12-16T18:19:20.327Z",
+  "updatedAt": "2026-12-17T22:04:00.777Z",
   "firstSeenAt": "2026-12-17T02:59:16.056Z",
   "week": "2026-W51"
 }
@@ -73,3 +79,4 @@ nomarch through 1\.4 contains an out\-of\-bounds write vulnerability in readlzw\
 - [sources\.debian\.org](<https://sources.debian.org/src/nomarch/1.4-5.1/readlzw.c/#L280-L296>)
 - [sources\.debian\.org](<https://sources.debian.org/src/nomarch/1.4-5.1/readlzw.c/#L92-L93>)
 - [www\.vulncheck\.com](<https://www.vulncheck.com/advisories/nomarch-through-1.4-out-of-bounds-write-via-convert-lzw-dynamic-maxstr>)
+- [bugs\.debian\.org](<https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157860>)

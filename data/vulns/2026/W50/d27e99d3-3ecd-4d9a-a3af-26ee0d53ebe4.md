@@ -10,9 +10,13 @@
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "os": [],
+  "os": [
+    "Windows"
+  ],
   "languages": [],
-  "products": [],
+  "products": [
+    "microsoft windows app"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -32,7 +36,7 @@
     }
   ],
   "publishedAt": "2026-12-08T18:24:01.567Z",
-  "updatedAt": "2026-12-08T19:18:46.677Z",
+  "updatedAt": "2026-12-17T21:23:41.430Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
   "week": "2026-W50"
 }
@@ -42,6 +46,7 @@
 
 - **ID**: CVE\-2026\-145335
 - **危険度**: High（重要） (CVSS 8.8)
+- **OS**: Windows
 - **公開**: 2026-12-08
 
 ## 原文

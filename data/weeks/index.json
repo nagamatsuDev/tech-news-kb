@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:12:18.024Z",
+  "updatedAt": "2026-12-18T02:08:32.519Z",
   "weeks": [
     {
       "week": "2026-W45",
@@ -25,8 +25,8 @@
     {
       "week": "2026-W48",
       "count": 1524,
-      "critical": 271,
-      "high": 1243,
+      "critical": 270,
+      "high": 1244,
       "kev": 11
     },
     {
@@ -38,17 +38,17 @@
     },
     {
       "week": "2026-W50",
-      "count": 3230,
-      "critical": 508,
-      "high": 2618,
+      "count": 3244,
+      "critical": 520,
+      "high": 2620,
       "kev": 12
     },
     {
       "week": "2026-W51",
-      "count": 1235,
-      "critical": 276,
-      "high": 948,
-      "kev": 20
+      "count": 1774,
+      "critical": 377,
+      "high": 1383,
+      "kev": 23
     }
   ]
 }

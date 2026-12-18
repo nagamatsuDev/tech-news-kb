@@ -6,6 +6,8 @@
   ],
   "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
   "summary": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+  "titleJa": "PingIDPingIDM不正なパーミッション割り当てによる重要なリソース脆弱性",
+  "summaryJa": "PingIDM における重要なリソース脆弱性に対する不正な許可割り当てにより、認証されたユーザはポリシーオブジェクト検証を使用して IDM サーバー上で Jlarary スクリプトを実行できます。これにより、ユーザはアプリケーションを不正に制御できます。アプリケーション。 ) )バージョン 8.1.2, 8.0.3, 7.5.4 の新しいインストールはデフォルトでは影響を受けないが、これらのバージョンにアップグレードするには構成更新が必要となる。",
   "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.9,
@@ -44,20 +46,12 @@
       "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
       "host": "support.pingidentity.com",
       "label": "support.pingidentity.com"
-    },
-    {
-      "kind": "reference",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
-      "host": "www.cisa.gov",
-      "label": "www.cisa.gov"
     }
   ],
   "publishedAt": "2026-12-02T21:18:17.430Z",
-  "updatedAt": "2026-12-05T05:19:42.103Z",
+  "updatedAt": "2026-12-17T21:18:12.670Z",
   "firstSeenAt": "2026-12-03T21:58:32.658Z",
-  "week": "2026-W49",
-  "titleJa": "PingIDPingIDM不正なパーミッション割り当てによる重要なリソース脆弱性",
-  "summaryJa": "PingIDM における重要なリソース脆弱性に対する不正な許可割り当てにより、認証されたユーザはポリシーオブジェクト検証を使用して IDM サーバー上で Jlarary スクリプトを実行できます。これにより、ユーザはアプリケーションを不正に制御できます。アプリケーション。 ) )バージョン 8.1.2, 8.0.3, 7.5.4 の新しいインストールはデフォルトでは影響を受けないが、これらのバージョンにアップグレードするには構成更新が必要となる。"
+  "week": "2026-W49"
 }
 ---
 
@@ -80,4 +74,3 @@ Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM a
 - [NVD CVE\-2026\-80325](<https://nvd.nist.gov/vuln/detail/CVE-2026-80325>)
 - [product\-downloads\.pingidentity\.com](<https://product-downloads.pingidentity.com/browse/idm/featured>)
 - [support\.pingidentity\.com](<https://support.pingidentity.com/s/article/PingIDM-SECADV202607>)
-- [www\.cisa\.gov](<https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325>)
