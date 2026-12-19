@@ -20,6 +20,12 @@
   "links": [
     {
       "kind": "vendor",
+      "url": "https://access.redhat.com/errata/RHSA-2026:118130",
+      "host": "access.redhat.com",
+      "label": "ベンダー発表 (access.redhat.com)"
+    },
+    {
+      "kind": "vendor",
       "url": "https://access.redhat.com/security/cve/CVE-2026-133354",
       "host": "access.redhat.com",
       "label": "ベンダー発表 (access.redhat.com)"
@@ -27,12 +33,6 @@
     {
       "kind": "vendor",
       "url": "https://access.redhat.com/security/cve/CVE-2026-152151",
-      "host": "access.redhat.com",
-      "label": "ベンダー発表 (access.redhat.com)"
-    },
-    {
-      "kind": "vendor",
-      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
       "host": "access.redhat.com",
       "label": "ベンダー発表 (access.redhat.com)"
     },
@@ -50,7 +50,7 @@
     }
   ],
   "publishedAt": "2026-12-15T12:20:23.673Z",
-  "updatedAt": "2026-12-16T21:22:08.720Z",
+  "updatedAt": "2026-12-18T05:19:28.230Z",
   "firstSeenAt": "2026-12-17T02:59:16.056Z",
   "week": "2026-W51"
 }
@@ -68,8 +68,8 @@ Source review identified potential custom\-host authorization bypass in RHDH Ope
 
 ## リンク
 
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:118130>)
 - [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/security/cve/CVE-2026-133354>)
 - [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/security/cve/CVE-2026-152151>)
-- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/security/vulnerabilities/RHSB-2026-022>)
 - [NVD CVE\-2026\-152151](<https://nvd.nist.gov/vuln/detail/CVE-2026-152151>)
 - [bugzilla\.redhat\.com](<https://bugzilla.redhat.com/show_bug.cgi?id=2596856>)

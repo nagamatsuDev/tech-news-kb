@@ -5,25 +5,16 @@
     "CVE-2026-85280",
     "GHSA-hwp8-w8pv-xq8f"
   ],
-  "title": "go-openapi swag: Uncontrolled resource consumption via YAML anchor/alias expansion in YAMLToJSON (\"billion laughs\") (DoS)",
-  "summary": "### Summary `yamlutils.YAMLToJSON` resolves YAML anchor/alias references by re-walking and re-expanding the aliased node tree on every reference (`yamlNode`, case `yaml.AliasNode`), rather than memoizing already-resolved aliases. A YAML document with a short chain of anchors, each does not benefit from the stdlib decoder's built-in max-nesting-depth guard (in place since Go 1.15). The same payload that crashes swag is rejected cleanly by `encoding/json.Unmarshal`. ### Impact Denial of Service: an unauthenticated remote attacker who can get a YAML document parsed by YAMLToJSON `(directly, or vi",
+  "title": "go-openapi swag provides utility packages used by go-openapi projects.",
+  "summary": "go-openapi swag provides utility packages used by go-openapi projects. Prior to 0.27.1, yamlutils.YAMLToJSON repeatedly expands the subtree referenced by each YAML alias without bounding cumulative alias expansion, and its yamlNode AliasNode handling re-walks and re-expands the aliased node tree on every reference rather than memoizing resolved aliases. An unauthenticated attacker who can supply YAML to an application that uses YAMLToJSON directly or through a go-openapi or go-swagger consumer can submit a compact chain of anchors whose repeated aliases expand disproportionately, exhausting resources and causing a fatal runtime error that terminates the process and its in-flight requests. This issue is fixed in 0.27.1.",
   "translation": "none",
   "severity": "high",
   "cvssScore": 8.2,
   "cvssVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
   "os": [],
-  "languages": [
-    "Go"
-  ],
+  "languages": [],
   "products": [],
-  "packages": [
-    {
-      "ecosystem": "Go",
-      "name": "github.com/go-openapi/swag/yamlutils",
-      "vulnerableRange": "<= 0.27.0",
-      "fixedVersion": "0.27.1"
-    }
-  ],
+  "packages": [],
   "sources": [
     "nvd",
     "ghsa"
@@ -67,23 +58,21 @@
     }
   ],
   "publishedAt": "2026-12-10T23:17:33.220Z",
-  "updatedAt": "2026-12-11T22:14:24Z",
+  "updatedAt": "2026-12-18T21:27:13.310Z",
   "firstSeenAt": "2026-12-12T12:07:09.979Z",
   "week": "2026-W50"
 }
 ---
 
-# go\-openapi swag\: Uncontrolled resource consumption via YAML anchor/alias expansion in YAMLToJSON \("billion laughs"\) \(DoS\)
+# go\-openapi swag provides utility packages used by go\-openapi projects\.
 
 - **ID**: CVE\-2026\-85280 / GHSA\-hwp8\-w8pv\-xq8f
 - **危険度**: High（重要） (CVSS 8.2)
-- **言語**: Go
-- **パッケージ**: Go/github\.com/go\-openapi/swag/yamlutils &lt;\= 0\.27\.0 → 0\.27\.1
 - **公開**: 2026-12-10
 
 ## 原文
 
-\#\#\# Summary \`yamlutils\.YAMLToJSON\` resolves YAML anchor/alias references by re\-walking and re\-expanding the aliased node tree on every reference \(\`yamlNode\`, case \`yaml\.AliasNode\`\), rather than memoizing already\-resolved aliases\. A YAML document with a short chain of anchors, each does not benefit from the stdlib decoder's built\-in max\-nesting\-depth guard \(in place since Go 1\.15\)\. The same payload that crashes swag is rejected cleanly by \`encoding/json\.Unmarshal\`\. \#\#\# Impact Denial of Service\: an unauthenticated remote attacker who can get a YAML document parsed by YAMLToJSON \`\(directly, or vi
+go\-openapi swag provides utility packages used by go\-openapi projects\. Prior to 0\.27\.1, yamlutils\.YAMLToJSON repeatedly expands the subtree referenced by each YAML alias without bounding cumulative alias expansion, and its yamlNode AliasNode handling re\-walks and re\-expands the aliased node tree on every reference rather than memoizing resolved aliases\. An unauthenticated attacker who can supply YAML to an application that uses YAMLToJSON directly or through a go\-openapi or go\-swagger consumer can submit a compact chain of anchors whose repeated aliases expand disproportionately, exhausting resources and causing a fatal runtime error that terminates the process and its in\-flight requests\. This issue is fixed in 0\.27\.1\.
 
 ## リンク
 

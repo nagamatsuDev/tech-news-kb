@@ -6,7 +6,7 @@
   ],
   "title": "Strict name matching in certificate revocation",
   "summary": "Strict name matching in certificate revocation",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.1,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
@@ -40,11 +40,12 @@
   "publishedAt": "2026-12-03T11:17:21.477Z",
   "updatedAt": "2026-12-08T21:18:13.387Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
-  "week": "2026-W49"
+  "week": "2026-W49",
+  "titleJa": "証明書の取り消しにおける厳密な名前マッチング"
 }
 ---
 
-# Strict name matching in certificate revocation
+# 証明書の取り消しにおける厳密な名前マッチング
 
 - **ID**: CVE\-2026\-116462
 - **危険度**: Critical（緊急） (CVSS 9.1)

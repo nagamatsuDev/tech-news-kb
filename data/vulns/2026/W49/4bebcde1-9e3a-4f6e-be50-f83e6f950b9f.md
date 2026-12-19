@@ -6,7 +6,7 @@
   ],
   "title": "A vulnerability was identified in TRENDnet TEW-824DRU 1.00b18.",
   "summary": "A vulnerability was identified in TRENDnet TEW-824DRU 1.00b18. Affected by this issue is some unknown functionality of the file /cgi/ssi. The manipulation of the argument syslog_server leads to os command injection. It is possible to initiate the attack remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.1,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
@@ -58,15 +58,21 @@
   "publishedAt": "2026-11-30T16:17:22.017Z",
   "updatedAt": "2026-11-30T18:18:55.790Z",
   "firstSeenAt": "2026-12-01T11:28:57.363Z",
-  "week": "2026-W49"
+  "week": "2026-W49",
+  "titleJa": "TRENDnet TEW-824DRU 1.00b18 で脆弱性が確認された。",
+  "summaryJa": "TRENDnet TEW-824DRU 1.00b18 で脆弱性が確認された。この問題の影響は、ファイル /cgi/ssi の未知の機能です。。。HgGument syslog_server の操作は、コマンドの注入につながります。。"
 }
 ---
 
-# A vulnerability was identified in TRENDnet TEW\-824DRU 1\.00b18\.
+# TRENDnet TEW\-824DRU 1\.00b18 で脆弱性が確認された。
 
 - **ID**: CVE\-2026\-138436
 - **危険度**: Critical（緊急） (CVSS 9.1)
 - **公開**: 2026-11-30
+
+## 概要（機械翻訳）
+
+TRENDnet TEW\-824DRU 1\.00b18 で脆弱性が確認された。この問題の影響は、ファイル /cgi/ssi の未知の機能です。。。HgGument syslog\_server の操作は、コマンドの注入につながります。。
 
 ## 原文
 
