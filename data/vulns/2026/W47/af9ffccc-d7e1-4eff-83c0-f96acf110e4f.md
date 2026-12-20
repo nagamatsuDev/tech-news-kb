@@ -6,7 +6,7 @@
   ],
   "title": "The NFC authentication handshake relies on a fixed, static challenge instead of a unique, random value for every session.",
   "summary": "The NFC authentication handshake relies on a fixed, static challenge instead of a unique, random value for every session. This allows an attacker to perform a \"replay attack,\" successfully authenticating by simply sending the same pre-recorded response.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.1,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
@@ -34,15 +34,21 @@
   "publishedAt": "2026-11-17T17:18:05.750Z",
   "updatedAt": "2026-12-02T21:03:13.560Z",
   "firstSeenAt": "2026-11-18T04:00:41.687Z",
-  "week": "2026-W47"
+  "week": "2026-W47",
+  "titleJa": "NFC認証ハンドシェイクは、セッション毎に固有のランダム値ではなく、固定された静的な課題に依存します。",
+  "summaryJa": "NFC認証ハンドシェイクは、セッション毎に固有のランダム値ではなく、固定された静的な課題に依存します。これにより、攻撃者は「再生攻撃」を実行でき、同じ事前記録された応答を送信するだけで認証に成功する。"
 }
 ---
 
-# The NFC authentication handshake relies on a fixed, static challenge instead of a unique, random value for every session\.
+# NFC認証ハンドシェイクは、セッション毎に固有のランダム値ではなく、固定された静的な課題に依存します。
 
 - **ID**: CVE\-2026\-130802
 - **危険度**: Critical（緊急） (CVSS 9.1)
 - **公開**: 2026-11-17
+
+## 概要（機械翻訳）
+
+NFC認証ハンドシェイクは、セッション毎に固有のランダム値ではなく、固定された静的な課題に依存します。これにより、攻撃者は「再生攻撃」を実行でき、同じ事前記録された応答を送信するだけで認証に成功する。
 
 ## 原文
 

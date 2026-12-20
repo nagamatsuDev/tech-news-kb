@@ -6,7 +6,7 @@
   ],
   "title": "A flaw was found in distributed-workloads.",
   "summary": "A flaw was found in distributed-workloads. A remote attacker could exploit a vulnerability in the pull_request_target workflow by submitting a specially crafted pull request. This workflow processes untrusted code from the pull request author while operating with the base repository's sensitive secrets, such as the SNYK_TOKEN, and its default write token. Consequently, an attacker could exfiltrate these secrets, leading to unauthorized access to the Snyk integration and potential control over the repository.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.1,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
@@ -40,11 +40,12 @@
   "publishedAt": "2026-11-06T07:17:52.420Z",
   "updatedAt": "2026-11-21T15:17:11.303Z",
   "firstSeenAt": "2026-11-24T09:50:50.375Z",
-  "week": "2026-W48"
+  "week": "2026-W48",
+  "titleJa": "フラグは分散ワークロードで発見された。"
 }
 ---
 
-# A flaw was found in distributed\-workloads\.
+# フラグは分散ワークロードで発見された。
 
 - **ID**: CVE\-2026\-83493
 - **危険度**: Critical（緊急） (CVSS 9.1)

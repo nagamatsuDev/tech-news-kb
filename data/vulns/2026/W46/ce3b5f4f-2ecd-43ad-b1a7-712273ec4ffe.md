@@ -6,7 +6,7 @@
   ],
   "title": "JSON::XS versions before 4.05 for Perl leak the decoded key of an object rejected for a missing colon in decode_hv.",
   "summary": "JSON::XS versions before 4.05 for Perl leak the decoded key of an object rejected for a missing colon in decode_hv.\n\nUnless it is short plain ASCII, a quoted key is decoded into a new scalar. Nothing frees that scalar when the object is rejected for a missing ':' after the key.\n\nA process that keeps running after a failed decode retains one key per rejected document, with its size chosen by the sender. Repeated requests exhaust process memory.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.1,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
@@ -34,11 +34,12 @@
   "publishedAt": "2026-11-14T12:17:43.560Z",
   "updatedAt": "2026-11-24T19:10:01.980Z",
   "firstSeenAt": "2026-11-18T04:00:41.687Z",
-  "week": "2026-W46"
+  "week": "2026-W46",
+  "titleJa": "JSON::XS は Perl 用の 4.05 より前のバージョンでは、decode_hv に欠落しているコロンに対しては拒否されるオブジェクトのデコードされたキーがリークされる。"
 }
 ---
 
-# JSON\:\:XS versions before 4\.05 for Perl leak the decoded key of an object rejected for a missing colon in decode\_hv\.
+# JSON\:\:XS は Perl 用の 4\.05 より前のバージョンでは、decode\_hv に欠落しているコロンに対しては拒否されるオブジェクトのデコードされたキーがリークされる。
 
 - **ID**: CVE\-2026\-124539
 - **危険度**: Critical（緊急） (CVSS 9.1)
