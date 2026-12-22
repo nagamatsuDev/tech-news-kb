@@ -12,7 +12,9 @@
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "google chrome"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -25,20 +27,20 @@
       "label": "ベンダー発表 (chromereleases.googleblog.com)"
     },
     {
+      "kind": "vendor",
+      "url": "https://issues.chromium.org/issues/573252246",
+      "host": "issues.chromium.org",
+      "label": "ベンダー発表 (issues.chromium.org)"
+    },
+    {
       "kind": "detail",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147942",
       "host": "nvd.nist.gov",
       "label": "NVD CVE-2026-147942"
-    },
-    {
-      "kind": "reference",
-      "url": "https://issues.chromium.org/issues/573252246",
-      "host": "issues.chromium.org",
-      "label": "issues.chromium.org"
     }
   ],
   "publishedAt": "2026-12-09T07:23:04.573Z",
-  "updatedAt": "2026-12-15T17:17:53.337Z",
+  "updatedAt": "2026-12-21T15:46:13.753Z",
   "firstSeenAt": "2026-12-16T10:03:51.754Z",
   "week": "2026-W50"
 }
@@ -57,5 +59,5 @@ Privilege elevation in Workers in Google Chrome prior to 159\.0\.8154\.58 allowe
 ## リンク
 
 - [ベンダー発表 \(chromereleases\.googleblog\.com\)](<https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html>)
+- [ベンダー発表 \(issues\.chromium\.org\)](<https://issues.chromium.org/issues/573252246>)
 - [NVD CVE\-2026\-147942](<https://nvd.nist.gov/vuln/detail/CVE-2026-147942>)
-- [issues\.chromium\.org](<https://issues.chromium.org/issues/573252246>)

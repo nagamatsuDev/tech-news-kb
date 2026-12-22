@@ -20,6 +20,12 @@
   "links": [
     {
       "kind": "vendor",
+      "url": "https://access.redhat.com/errata/RHSA-2026:120604",
+      "host": "access.redhat.com",
+      "label": "ベンダー発表 (access.redhat.com)"
+    },
+    {
+      "kind": "vendor",
       "url": "https://access.redhat.com/security/cve/CVE-2026-147411",
       "host": "access.redhat.com",
       "label": "ベンダー発表 (access.redhat.com)"
@@ -44,7 +50,7 @@
     }
   ],
   "publishedAt": "2026-12-09T09:18:16.023Z",
-  "updatedAt": "2026-12-09T09:18:16.187Z",
+  "updatedAt": "2026-12-21T18:19:52.127Z",
   "firstSeenAt": "2026-12-10T11:02:15.863Z",
   "week": "2026-W50"
 }
@@ -64,6 +70,7 @@ Affected are users of netty\-codec\-stomp versions up to and including 4\.1\.141
 
 ## リンク
 
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:120604>)
 - [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/security/cve/CVE-2026-147411>)
 - [ベンダー発表 \(github\.com\)](<https://github.com/netty/netty/security/advisories/GHSA-45h7-34qq-rc6g>)
 - [NVD CVE\-2026\-147411](<https://nvd.nist.gov/vuln/detail/CVE-2026-147411>)

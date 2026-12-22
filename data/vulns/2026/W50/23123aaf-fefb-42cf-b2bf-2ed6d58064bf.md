@@ -14,7 +14,9 @@
     "Android"
   ],
   "languages": [],
-  "products": [],
+  "products": [
+    "google chrome"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -31,16 +33,10 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141784",
       "host": "nvd.nist.gov",
       "label": "NVD CVE-2026-141784"
-    },
-    {
-      "kind": "reference",
-      "url": "https://issues.chromium.org/issues/584312553",
-      "host": "issues.chromium.org",
-      "label": "issues.chromium.org"
     }
   ],
   "publishedAt": "2026-12-09T07:21:36.350Z",
-  "updatedAt": "2026-12-09T07:21:36.480Z",
+  "updatedAt": "2026-12-21T14:52:41.677Z",
   "firstSeenAt": "2026-12-10T11:02:15.863Z",
   "week": "2026-W50"
 }
@@ -61,4 +57,3 @@ Integer overflow in Skia in Google Chrome on on Android prior to 158\.0\.8127\.1
 
 - [ベンダー発表 \(chromereleases\.googleblog\.com\)](<https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html>)
 - [NVD CVE\-2026\-141784](<https://nvd.nist.gov/vuln/detail/CVE-2026-141784>)
-- [issues\.chromium\.org](<https://issues.chromium.org/issues/584312553>)

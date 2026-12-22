@@ -26,6 +26,12 @@
     },
     {
       "kind": "vendor",
+      "url": "https://access.redhat.com/errata/RHSA-2026:120687",
+      "host": "access.redhat.com",
+      "label": "ベンダー発表 (access.redhat.com)"
+    },
+    {
+      "kind": "vendor",
       "url": "https://access.redhat.com/security/cve/CVE-2026-151237",
       "host": "access.redhat.com",
       "label": "ベンダー発表 (access.redhat.com)"
@@ -68,7 +74,7 @@
     }
   ],
   "publishedAt": "2026-12-14T12:17:46.917Z",
-  "updatedAt": "2026-12-17T15:24:40.673Z",
+  "updatedAt": "2026-12-21T23:18:58.933Z",
   "firstSeenAt": "2026-12-15T16:24:02.368Z",
   "week": "2026-W51"
 }
@@ -87,6 +93,7 @@ A flaw was found in Evince\. The incomplete fix for CVE\-2026\-46529 quoted atta
 ## リンク
 
 - [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:116919>)
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:120687>)
 - [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/security/cve/CVE-2026-151237>)
 - [NVD CVE\-2026\-151237](<https://nvd.nist.gov/vuln/detail/CVE-2026-151237>)
 - [bugzilla\.redhat\.com](<https://bugzilla.redhat.com/show_bug.cgi?id=2597839>)

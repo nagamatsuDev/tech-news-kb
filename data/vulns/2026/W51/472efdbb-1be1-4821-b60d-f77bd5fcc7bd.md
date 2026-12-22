@@ -12,7 +12,9 @@
   "cvssVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "google chrome"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -38,7 +40,7 @@
     }
   ],
   "publishedAt": "2026-12-16T00:23:51.460Z",
-  "updatedAt": "2026-12-17T15:25:25.590Z",
+  "updatedAt": "2026-12-21T16:07:39.757Z",
   "firstSeenAt": "2026-12-17T02:59:16.056Z",
   "week": "2026-W51"
 }
