@@ -12,7 +12,12 @@
   "cvssVector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "microsoft sql server 2017",
+    "microsoft sql server 2019",
+    "microsoft sql server 2022",
+    "microsoft sql server 2025"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -32,7 +37,7 @@
     }
   ],
   "publishedAt": "2026-12-08T18:22:17.883Z",
-  "updatedAt": "2026-12-08T21:21:00.460Z",
+  "updatedAt": "2026-12-23T01:33:01.770Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
   "week": "2026-W50"
 }

@@ -13,7 +13,9 @@
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
   "os": [],
   "languages": [],
-  "products": [],
+  "products": [
+    "microsoft identity manager"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -33,7 +35,7 @@
     }
   ],
   "publishedAt": "2026-12-08T18:24:21.383Z",
-  "updatedAt": "2026-12-08T19:18:53.530Z",
+  "updatedAt": "2026-12-22T17:47:34.270Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
   "week": "2026-W50"
 }

@@ -6,6 +6,8 @@
   ],
   "title": "A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications.",
   "summary": "A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications. The issue occurs when the system incorrectly merges different security policies for the same web path, causing it to ignore required authentication rules in favor of public access rules. An unauthenticated attacker could exploit this to bypass security protections and access restricted parts of the application.",
+  "titleJa": "欠陥はQuarkus HTTPセキュリティコンポーネントに見出され、Webアプリケーションへのアクセス管理に使われている。",
+  "summaryJa": "欠陥はQuarkus HTTPセキュリティコンポーネントに見出され、Webアプリケーションへのアクセス管理に使用されている。は、Webアプリケーションへのアクセス管理に利用される。この問題は、システムが同じWebパスに対して異なるセキュリティポリシーを誤ってマージし、パブリックアクセス規則に好意的な要求された認証規則を無視した場合に発生する。認証されていない攻撃者は、セキュリティ保護を回避し、アプリケーションの制限された部分にアクセスするためにこれを利用することができる。。",
   "translation": "machine",
   "severity": "critical",
   "cvssScore": 9.1,
@@ -32,7 +34,7 @@
     },
     {
       "kind": "vendor",
-      "url": "https://access.redhat.com/security/cve/CVE-2026-121840",
+      "url": "https://access.redhat.com/errata/RHSA-2026:121513",
       "host": "access.redhat.com",
       "label": "ベンダー発表 (access.redhat.com)"
     },
@@ -50,11 +52,9 @@
     }
   ],
   "publishedAt": "2026-12-11T17:20:33.157Z",
-  "updatedAt": "2026-12-16T03:17:48.953Z",
+  "updatedAt": "2026-12-22T14:19:25.197Z",
   "firstSeenAt": "2026-12-12T12:07:09.979Z",
-  "week": "2026-W50",
-  "titleJa": "欠陥はQuarkus HTTPセキュリティコンポーネントに見出され、Webアプリケーションへのアクセス管理に使われている。",
-  "summaryJa": "欠陥はQuarkus HTTPセキュリティコンポーネントに見出され、Webアプリケーションへのアクセス管理に使用されている。は、Webアプリケーションへのアクセス管理に利用される。この問題は、システムが同じWebパスに対して異なるセキュリティポリシーを誤ってマージし、パブリックアクセス規則に好意的な要求された認証規則を無視した場合に発生する。認証されていない攻撃者は、セキュリティ保護を回避し、アプリケーションの制限された部分にアクセスするためにこれを利用することができる。。"
+  "week": "2026-W50"
 }
 ---
 
@@ -76,6 +76,6 @@ A flaw was found in the Quarkus HTTP security component, which is used to manage
 
 - [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:112792>)
 - [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:112897>)
-- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/security/cve/CVE-2026-121840>)
+- [ベンダー発表 \(access\.redhat\.com\)](<https://access.redhat.com/errata/RHSA-2026:121513>)
 - [NVD CVE\-2026\-121840](<https://nvd.nist.gov/vuln/detail/CVE-2026-121840>)
 - [bugzilla\.redhat\.com](<https://bugzilla.redhat.com/show_bug.cgi?id=2566746>)
