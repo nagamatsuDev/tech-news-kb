@@ -11,11 +11,17 @@
   "cvssScore": 8.4,
   "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "os": [
+    "iOS",
     "macOS",
-    "iOS"
+    "Network/Firmware"
   ],
   "languages": [],
-  "products": [],
+  "products": [
+    "apple ipados",
+    "apple iphone os",
+    "apple macos",
+    "apple visionos"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -47,7 +53,7 @@
     }
   ],
   "publishedAt": "2026-12-14T22:18:01.423Z",
-  "updatedAt": "2026-12-17T00:18:29.137Z",
+  "updatedAt": "2026-12-23T18:40:59.057Z",
   "firstSeenAt": "2026-12-17T02:59:16.056Z",
   "week": "2026-W51"
 }
@@ -57,7 +63,7 @@
 
 - **ID**: CVE\-2026\-112549
 - **危険度**: High（重要） (CVSS 8.4)
-- **OS**: macOS, iOS
+- **OS**: iOS, macOS, Network/Firmware
 - **公開**: 2026-12-14
 
 ## 原文

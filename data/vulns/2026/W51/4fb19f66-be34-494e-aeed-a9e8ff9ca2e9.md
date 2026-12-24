@@ -4,8 +4,8 @@
   "ids": [
     "CVE-2026-152151"
   ],
-  "title": "Source review identified potential custom-host authorization bypass in RHDH Operator.",
-  "summary": "Source review identified potential custom-host authorization bypass in RHDH Operator. A tenant-controlled Backstage resource can supply a Route hostname that the operator creates using its broader custom-host permission. If accepted by ingress admission, this may allow a tenant to claim a hostname they could not create directly.",
+  "title": "A flaw was found in the Red Hat Developer Hub Operator.",
+  "summary": "A flaw was found in the Red Hat Developer Hub Operator. An authenticated user with permission to edit a namespace can specify an arbitrary route hostname within a custom resource configuration. Because the operator uses elevated cluster privileges without validating host ownership or user authorization, an attacker can claim and hijack route hostnames across other namespaces on the cluster.",
   "translation": "none",
   "severity": "high",
   "cvssScore": 7.5,
@@ -50,13 +50,13 @@
     }
   ],
   "publishedAt": "2026-12-15T12:20:23.673Z",
-  "updatedAt": "2026-12-22T20:19:18.403Z",
+  "updatedAt": "2026-12-23T18:19:18.800Z",
   "firstSeenAt": "2026-12-17T02:59:16.056Z",
   "week": "2026-W51"
 }
 ---
 
-# Source review identified potential custom\-host authorization bypass in RHDH Operator\.
+# A flaw was found in the Red Hat Developer Hub Operator\.
 
 - **ID**: CVE\-2026\-152151
 - **危険度**: High（重要） (CVSS 7.5)
@@ -64,7 +64,7 @@
 
 ## 原文
 
-Source review identified potential custom\-host authorization bypass in RHDH Operator\. A tenant\-controlled Backstage resource can supply a Route hostname that the operator creates using its broader custom\-host permission\. If accepted by ingress admission, this may allow a tenant to claim a hostname they could not create directly\.
+A flaw was found in the Red Hat Developer Hub Operator\. An authenticated user with permission to edit a namespace can specify an arbitrary route hostname within a custom resource configuration\. Because the operator uses elevated cluster privileges without validating host ownership or user authorization, an attacker can claim and hijack route hostnames across other namespaces on the cluster\.
 
 ## リンク
 

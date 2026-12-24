@@ -6,7 +6,7 @@
   ],
   "title": "Use after free in Blink in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox v...",
   "summary": "Use after free in Blink in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -40,15 +40,21 @@
   "publishedAt": "2026-12-16T00:23:48.680Z",
   "updatedAt": "2026-12-17T15:25:21.077Z",
   "firstSeenAt": "2026-12-17T02:59:16.056Z",
-  "week": "2026-W51"
+  "week": "2026-W51",
+  "titleJa": "Google Chromeで無料公開したBlinkは、159.0.8154.107より前だった。",
+  "summaryJa": "Google Chromeで無料使用して、リモートアタッカーがHTMLページからサンドボックス内でHgjsraryコードを実行することができるようになった。................................................ # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # > > # > > # > > > # は、Google</>(クロムのセキュリティの厳しさ:高)は"
 }
 ---
 
-# Use after free in Blink in Google Chrome prior to 159\.0\.8154\.107 allowed a remote attacker to execute arbitrary code inside the sandbox v\.\.\.
+# Google Chromeで無料公開したBlinkは、159\.0\.8154\.107より前だった。
 
 - **ID**: CVE\-2026\-153230
 - **危険度**: High（重要） (CVSS 8.8)
 - **公開**: 2026-12-16
+
+## 概要（機械翻訳）
+
+Google Chromeで無料使用して、リモートアタッカーがHTMLページからサンドボックス内でHgjsraryコードを実行することができるようになった。\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\.\. \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# \# &gt; &gt; \# &gt; &gt; \# &gt; &gt; &gt; \# は、Google&lt;/&gt;\(クロムのセキュリティの厳しさ\:高\)は
 
 ## 原文
 

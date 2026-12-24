@@ -5,7 +5,7 @@
     "CVE-2026-145573",
     "GHSA-8g3h-c45c-7pg3"
   ],
-  "title": "ultrajson leaks objects returned by a recursive `default` handler",
+  "title": "ujson leaks objects returned by a recursive `default` handler",
   "summary": "### Summary ultrajson leaks one reference on every failed `ujson.dumps()`/`ujson.dump()`/`ujson.encode()` call if it uses a `default=` handler and that handler recursively returns an unserializable object until ultrajson's recursion limit kicks in. ### Details ultrajson's serialisation functions take an optional `default()` function to convert non-serialisable types into serialisable ones. This function may return a non-serialisable type which will be fed back into `default()` until either a serialisable object is returned or a maximum depth of 3 is reached, at which point a TypeError is raise",
   "translation": "none",
   "severity": "low",
@@ -19,7 +19,7 @@
   "packages": [
     {
       "ecosystem": "PyPI",
-      "name": "ultrajson",
+      "name": "ujson",
       "vulnerableRange": ">= 4.2.0, < 6.0.0",
       "fixedVersion": "6.0.0"
     }
@@ -72,18 +72,18 @@
     }
   ],
   "publishedAt": "2026-12-21T22:56:07Z",
-  "updatedAt": "2026-12-21T22:56:58Z",
+  "updatedAt": "2026-12-23T15:41:48Z",
   "firstSeenAt": "2026-12-22T03:40:25.067Z",
   "week": "2026-W52"
 }
 ---
 
-# ultrajson leaks objects returned by a recursive \`default\` handler
+# ujson leaks objects returned by a recursive \`default\` handler
 
 - **ID**: CVE\-2026\-145573 / GHSA\-8g3h\-c45c\-7pg3
 - **危険度**: Low（注意） (CVSS 3.7)
 - **言語**: Python
-- **パッケージ**: PyPI/ultrajson &gt;\= 4\.2\.0, &lt; 6\.0\.0 → 6\.0\.0
+- **パッケージ**: PyPI/ujson &gt;\= 4\.2\.0, &lt; 6\.0\.0 → 6\.0\.0
 - **公開**: 2026-12-21
 
 ## 原文

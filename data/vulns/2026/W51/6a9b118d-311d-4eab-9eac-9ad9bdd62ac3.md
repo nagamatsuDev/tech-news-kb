@@ -6,7 +6,7 @@
   ],
   "title": "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox vi...",
   "summary": "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -40,15 +40,21 @@
   "publishedAt": "2026-12-16T00:23:46.810Z",
   "updatedAt": "2026-12-17T15:25:17.683Z",
   "firstSeenAt": "2026-12-17T02:59:16.056Z",
-  "week": "2026-W51"
+  "week": "2026-W51",
+  "titleJa": "Google Chromeで無料利用して159.0.8154.107より前のこと。リモート攻撃者がサンドボックス内からHgBraryコードを実行することができる。",
+  "summaryJa": "Google Chromeで無料使用した後、159.0.8154.107以前の使用では、リモートアタッカーは、グラフ化されたHTMLページを介してサンドボックス内でHgلraryコードを実行することができた。。は、Google Chromeは、Google Chromeのブラウザから、Google Chromeにアクセスできる。は、Google Chromeのブラウザから、Google Chromeブラウザから、Google Chromeにアクセスできる。は、Google Chromeブラウザから、Google Chromeに、Google Chromeのブラウザから、Google Chromeに、リモートアタッカーが、ブラウザからアクセスし、ブラウザからアクセスし、ブラウザから、ブラウザからアクセスし、ブラウザからアクセスし、ブラウザからアクセスし、ブラウザから、ブラウザに、ブラウザからアクセスし、ブラウザから、ブラウザから、さらにアクセスし、ブラウザに、さらにアクセスし、さらにアクセスし、ブラウザに、さらに、ブラウザに、さらにアクセスした。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。と、Google。。。。。。。。。。。。。。。。。。。。。と、Google。と、Google。。。。。。。。。と、Google。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。(クロムのセキュリティの厳しさ:高)は"
 }
 ---
 
-# Use after free in Grid in Google Chrome prior to 159\.0\.8154\.107 allowed a remote attacker to execute arbitrary code inside the sandbox vi\.\.\.
+# Google Chromeで無料利用して159\.0\.8154\.107より前のこと。リモート攻撃者がサンドボックス内からHgBraryコードを実行することができる。
 
 - **ID**: CVE\-2026\-153215
 - **危険度**: High（重要） (CVSS 8.8)
 - **公開**: 2026-12-16
+
+## 概要（機械翻訳）
+
+Google Chromeで無料使用した後、159\.0\.8154\.107以前の使用では、リモートアタッカーは、グラフ化されたHTMLページを介してサンドボックス内でHgلraryコードを実行することができた。。は、Google Chromeは、Google Chromeのブラウザから、Google Chromeにアクセスできる。は、Google Chromeのブラウザから、Google Chromeブラウザから、Google Chromeにアクセスできる。は、Google Chromeブラウザから、Google Chromeに、Google Chromeのブラウザから、Google Chromeに、リモートアタッカーが、ブラウザからアクセスし、ブラウザからアクセスし、ブラウザから、ブラウザからアクセスし、ブラウザからアクセスし、ブラウザからアクセスし、ブラウザから、ブラウザに、ブラウザからアクセスし、ブラウザから、ブラウザから、さらにアクセスし、ブラウザに、さらにアクセスし、さらにアクセスし、ブラウザに、さらに、ブラウザに、さらにアクセスした。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。と、Google。。。。。。。。。。。。。。。。。。。。。と、Google。と、Google。。。。。。。。。と、Google。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。\(クロムのセキュリティの厳しさ\:高\)は
 
 ## 原文
 
