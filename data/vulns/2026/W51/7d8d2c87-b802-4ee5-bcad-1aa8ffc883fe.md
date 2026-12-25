@@ -6,7 +6,7 @@
   ],
   "title": "Integer overflow in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandb...",
   "summary": "Integer overflow in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -40,15 +40,21 @@
   "publishedAt": "2026-12-16T00:23:36.727Z",
   "updatedAt": "2026-12-17T15:25:02.187Z",
   "firstSeenAt": "2026-12-17T02:59:16.056Z",
-  "week": "2026-W51"
+  "week": "2026-W51",
+  "titleJa": "Google Chromeのワーカに、リモートアタッカーがJBBRaryコードを実行することができる159.0.8154.107以前の整数オーバーフロー。",
+  "summaryJa": "Google Chromeのワーカに課せられた整数オーバーフローは、159.0.8154.107以前のものだ。リモートアタッカーは、グラフ化されたHTMLページを通してサンドボックス内でHgbitraryコードを実行することができる。(クロムのセキュリティの重大度:高):クローム:クローム:ハイ):クロームはにし"
 }
 ---
 
-# Integer overflow in Workers in Google Chrome prior to 159\.0\.8154\.107 allowed a remote attacker to execute arbitrary code inside the sandb\.\.\.
+# Google Chromeのワーカに、リモートアタッカーがJBBRaryコードを実行することができる159\.0\.8154\.107以前の整数オーバーフロー。
 
 - **ID**: CVE\-2026\-153133
 - **危険度**: High（重要） (CVSS 8.8)
 - **公開**: 2026-12-16
+
+## 概要（機械翻訳）
+
+Google Chromeのワーカに課せられた整数オーバーフローは、159\.0\.8154\.107以前のものだ。リモートアタッカーは、グラフ化されたHTMLページを通してサンドボックス内でHgbitraryコードを実行することができる。\(クロムのセキュリティの重大度\:高\)\:クローム\:クローム\:ハイ\)\:クロームはにし
 
 ## 原文
 

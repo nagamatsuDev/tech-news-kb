@@ -6,7 +6,7 @@
   ],
   "title": "The Mobile Repair Zone theme for WordPress is vulnerable to arbitrary file upload due to a missing capability check and missing nonce ver...",
   "summary": "The Mobile Repair Zone theme for WordPress is vulnerable to arbitrary file upload due to a missing capability check and missing nonce verification on the mobile_repair_zone_install_and_activate_plugin() AJAX handler in versions up to, and including, 2.5.8. The handler registered via wp_ajax_mobile_repair_zone_install_and_activate_plugin reads attacker-controlled $_POST['plugin_details'] (plugin_url, plugin_text_domain, plugin_main_file) and passes them unchecked into a chain that downloads a ZIP from an attacker-supplied URL, writes it into wp-content/plugins/, unzips it with unzip_file(), and finally invokes activate_plugin() on an attacker-named main file. This makes it possible for authenticated attackers, with Subscriber-level access and above, to upload arbitrary files on the affected site's server which may make remote code execution possible.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -60,16 +60,22 @@
   "publishedAt": "2026-12-15T10:19:51.053Z",
   "updatedAt": "2026-12-15T12:19:43.020Z",
   "firstSeenAt": "2026-12-15T16:24:02.368Z",
-  "week": "2026-W51"
+  "week": "2026-W51",
+  "titleJa": "WordPressのMobile Repair Zoneテーマは、機能チェックの欠如や、.NET 4.5での欠落により、ファイルアップロードが悪くなる。",
+  "summaryJa": "モバイル修復 ワードプレス用のZoneテーマは、.NET 4.5.8までのバージョンにおいてmobile_repair_zone_install_and_activate_plugin() AJAXハンドラ上で、機能チェックの欠落や検証の欠落により、Hgbitraryファイルのアップロードに悪影響します。"
 }
 ---
 
-# The Mobile Repair Zone theme for WordPress is vulnerable to arbitrary file upload due to a missing capability check and missing nonce ver\.\.\.
+# WordPressのMobile Repair Zoneテーマは、機能チェックの欠如や、\.NET 4\.5での欠落により、ファイルアップロードが悪くなる。
 
 - **ID**: CVE\-2026\-111742
 - **危険度**: High（重要） (CVSS 8.8)
 - **言語**: PHP
 - **公開**: 2026-12-15
+
+## 概要（機械翻訳）
+
+モバイル修復 ワードプレス用のZoneテーマは、\.NET 4\.5\.8までのバージョンにおいてmobile\_repair\_zone\_install\_and\_activate\_plugin\(\) AJAXハンドラ上で、機能チェックの欠落や検証の欠落により、Hgbitraryファイルのアップロードに悪影響します。
 
 ## 原文
 

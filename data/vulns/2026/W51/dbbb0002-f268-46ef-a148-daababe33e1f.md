@@ -14,7 +14,9 @@
     "macOS"
   ],
   "languages": [],
-  "products": [],
+  "products": [
+    "apple macos"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -46,7 +48,7 @@
     }
   ],
   "publishedAt": "2026-12-14T22:18:22.923Z",
-  "updatedAt": "2026-12-22T21:18:06.000Z",
+  "updatedAt": "2026-12-24T18:30:14.950Z",
   "firstSeenAt": "2026-12-23T03:03:44.494Z",
   "week": "2026-W51"
 }

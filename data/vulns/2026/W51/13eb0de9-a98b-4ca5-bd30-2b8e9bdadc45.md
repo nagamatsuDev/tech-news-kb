@@ -6,7 +6,7 @@
   ],
   "title": "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via...",
   "summary": "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -40,15 +40,21 @@
   "publishedAt": "2026-12-16T00:23:40.320Z",
   "updatedAt": "2026-12-17T15:25:07.443Z",
   "firstSeenAt": "2026-12-17T02:59:16.056Z",
-  "week": "2026-W51"
+  "week": "2026-W51",
+  "titleJa": "Google Chromeで無料になった後、リモート攻撃者が.NET FrameworkでZbzraryコードを実行することができるようになった。",
+  "summaryJa": "Google Chromeで無料になった後、159.0.8154.107以前には、リモートアタッカーは、グラフ化されたHTMLページを通してサンドボックス内でHgbitraryコードを実行することができた。は、Google ChromeのXMLで使用した。..。は、Google ChromeのXMLで、Google ChromeのHTMLで、Google ChromeのHTMLで、.は、Google ChromeのHTMLで、.は、.、.は、Google Chromeの.。は、Google Chromeは、Google Chromeののブラウザから、Google Chromeが、Google Chromeのブラウザから、リモートアタッカーが、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、それには、ブラウザ、ブラウザ、ブラウザ、それに、ブラウザ、それに、その、そのように、そのように、と、そのように、そのように、と、と、と、Google、と、Google、その““““““““““““““““、”、”、”、”、”、”、”、”、”、”、”、と、と、と、と、と、と、と、と、Google、それぞれ”、と、と、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、と、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、と、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、その、それぞれ、と、と、と、それぞれ、それぞれ、それぞれ、その、その、その、その、と、その、その、と、と、と、その、その、その、その、その、と、その、その、その、その、と、その、その、その、と、その、その、と、その、と、と、と、と、と、と、と、と、と、と、その、と、と、と、二つの、その、、、、、と、二つの、その、その、その、その、その、と、と、二つの、二つの、と、と、二つの、と、と、と、と、と、と、二つの、二つの、二つの、と、と、二つの、と(クロムのセキュリティの厳しさ:高)はは"
 }
 ---
 
-# Use after free in XML in Google Chrome prior to 159\.0\.8154\.107 allowed a remote attacker to execute arbitrary code inside the sandbox via\.\.\.
+# Google Chromeで無料になった後、リモート攻撃者が\.NET FrameworkでZbzraryコードを実行することができるようになった。
 
 - **ID**: CVE\-2026\-153162
 - **危険度**: High（重要） (CVSS 8.8)
 - **公開**: 2026-12-16
+
+## 概要（機械翻訳）
+
+Google Chromeで無料になった後、159\.0\.8154\.107以前には、リモートアタッカーは、グラフ化されたHTMLページを通してサンドボックス内でHgbitraryコードを実行することができた。は、Google ChromeのXMLで使用した。\.\.。は、Google ChromeのXMLで、Google ChromeのHTMLで、Google ChromeのHTMLで、\.は、Google ChromeのHTMLで、\.は、\.、\.は、Google Chromeの\.。は、Google Chromeは、Google Chromeののブラウザから、Google Chromeが、Google Chromeのブラウザから、リモートアタッカーが、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザから、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、ブラウザ、それには、ブラウザ、ブラウザ、ブラウザ、それに、ブラウザ、それに、その、そのように、そのように、と、そのように、そのように、と、と、と、Google、と、Google、その““““““““““““““““、”、”、”、”、”、”、”、”、”、”、”、と、と、と、と、と、と、と、と、Google、それぞれ”、と、と、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、と、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、と、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、それぞれ、その、それぞれ、と、と、と、それぞれ、それぞれ、それぞれ、その、その、その、その、と、その、その、と、と、と、その、その、その、その、その、と、その、その、その、その、と、その、その、その、と、その、その、と、その、と、と、と、と、と、と、と、と、と、と、その、と、と、と、二つの、その、、、、、と、二つの、その、その、その、その、その、と、と、二つの、二つの、と、と、二つの、と、と、と、と、と、と、二つの、二つの、二つの、と、と、二つの、と\(クロムのセキュリティの厳しさ\:高\)はは
 
 ## 原文
 

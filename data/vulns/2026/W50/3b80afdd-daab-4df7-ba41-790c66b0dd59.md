@@ -8,13 +8,24 @@
   "summary": "Use after free in Windows DirectX allows an authorized attacker to elevate privileges locally.",
   "translation": "none",
   "severity": "high",
-  "cvssScore": 7.5,
-  "cvssVector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+  "cvssScore": 7.8,
+  "cvssVector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
   "os": [
     "Windows"
   ],
   "languages": [],
-  "products": [],
+  "products": [
+    "microsoft windows 10 1809",
+    "microsoft windows 10 21h2",
+    "microsoft windows 10 22h2",
+    "microsoft windows 11 24h2",
+    "microsoft windows 11 25h2",
+    "microsoft windows 11 26h1",
+    "microsoft windows 11 26h2",
+    "microsoft windows server 2019",
+    "microsoft windows server 2022",
+    "microsoft windows server 2025"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -34,7 +45,7 @@
     }
   ],
   "publishedAt": "2026-12-08T18:23:28.113Z",
-  "updatedAt": "2026-12-08T19:18:23.980Z",
+  "updatedAt": "2026-12-24T16:56:21.770Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
   "week": "2026-W50"
 }
@@ -43,7 +54,7 @@
 # Use after free in Windows DirectX allows an authorized attacker to elevate privileges locally\.
 
 - **ID**: CVE\-2026\-142731
-- **危険度**: High（重要） (CVSS 7.5)
+- **危険度**: High（重要） (CVSS 7.8)
 - **OS**: Windows
 - **公開**: 2026-12-08
 
