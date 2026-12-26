@@ -6,7 +6,7 @@
   ],
   "title": "Iocharger firmware before 20261027 contains an unauthenticated OS command injection vulnerability in the Bluetooth LE user registration h...",
   "summary": "Iocharger firmware before 20261027 contains an unauthenticated OS command injection vulnerability in the Bluetooth LE user registration handler on factory-default chargers. Attackers within Bluetooth range can register with crafted account details to execute commands as root and steal OCPP backend credentials to impersonate the charger.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -40,15 +40,21 @@
   "publishedAt": "2026-12-11T15:19:48.860Z",
   "updatedAt": "2026-12-11T17:20:52.670Z",
   "firstSeenAt": "2026-12-12T12:07:09.979Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "Iochargerファームウェアは、20261027以前のBluetooth LEユーザー登録に認証されていないOSコマンドインジェクション脆弱性が含まれています。",
+  "summaryJa": "20261027以前のIochargerファームウェアには、工場デフォルト充電器のBluetooth LEユーザー登録ハンドラに、認証されていないOSコマンド注入脆弱性が含まれています。。Bluetooth レンジ内の攻撃者は、アカウントの詳細をグラフ化して登録し、OCPP バックエンドの認証情報をルートおよび盗聴して充電器を偽装できます。"
 }
 ---
 
-# Iocharger firmware before 20261027 contains an unauthenticated OS command injection vulnerability in the Bluetooth LE user registration h\.\.\.
+# Iochargerファームウェアは、20261027以前のBluetooth LEユーザー登録に認証されていないOSコマンドインジェクション脆弱性が含まれています。
 
 - **ID**: CVE\-2026\-22667
 - **危険度**: High（重要） (CVSS 8.8)
 - **公開**: 2026-12-11
+
+## 概要（機械翻訳）
+
+20261027以前のIochargerファームウェアには、工場デフォルト充電器のBluetooth LEユーザー登録ハンドラに、認証されていないOSコマンド注入脆弱性が含まれています。。Bluetooth レンジ内の攻撃者は、アカウントの詳細をグラフ化して登録し、OCPP バックエンドの認証情報をルートおよび盗聴して充電器を偽装できます。
 
 ## 原文
 

@@ -6,7 +6,7 @@
   ],
   "title": "N-able N-central before 2026.4.1 HF5 loads a Java class named by the stored value type of a profile setting, and request parameter bindin...",
   "summary": "N-able N-central before 2026.4.1 HF5 loads a Java class named by the stored value type of a profile setting, and request parameter binding allows a user to change that value type. An authenticated attacker with low privileges can cause the server to load a class of their choosing and execute arbitrary code as the N-central service account.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -38,16 +38,22 @@
   "publishedAt": "2026-12-09T15:18:59.523Z",
   "updatedAt": "2026-12-22T18:46:55.163Z",
   "firstSeenAt": "2026-12-10T11:02:15.863Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "2026.4.1以前のN-able N-centralは、プロファイル設定のストアドバリュータイプによって指定されたJavaクラスをロードし、パラメータをバインドする。",
+  "summaryJa": "N-able N-central before 2026.4.1 HF5はプロファイル設定のストアドバリュータイプによって指定されたJavaクラスをロードし、リクエストパラメータバインディングはユーザがその値タイプを変更できるようにする。....特権の低い認証された攻撃者は、サーバーが選択されたクラスをロードし、N-CentralサービスアカウントとしてJJRaryコードを実行する。は、サーバーが実行した。は、サーバーが実行した。"
 }
 ---
 
-# N\-able N\-central before 2026\.4\.1 HF5 loads a Java class named by the stored value type of a profile setting, and request parameter bindin\.\.\.
+# 2026\.4\.1以前のN\-able N\-centralは、プロファイル設定のストアドバリュータイプによって指定されたJavaクラスをロードし、パラメータをバインドする。
 
 - **ID**: CVE\-2026\-148706
 - **危険度**: High（重要） (CVSS 8.8)
 - **言語**: Java/Kotlin
 - **公開**: 2026-12-09
+
+## 概要（機械翻訳）
+
+N\-able N\-central before 2026\.4\.1 HF5はプロファイル設定のストアドバリュータイプによって指定されたJavaクラスをロードし、リクエストパラメータバインディングはユーザがその値タイプを変更できるようにする。\.\.\.\.特権の低い認証された攻撃者は、サーバーが選択されたクラスをロードし、N\-CentralサービスアカウントとしてJJRaryコードを実行する。は、サーバーが実行した。は、サーバーが実行した。
 
 ## 原文
 

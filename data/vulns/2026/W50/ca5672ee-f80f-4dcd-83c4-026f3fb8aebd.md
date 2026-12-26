@@ -6,7 +6,7 @@
   ],
   "title": "A flaw was found in sources-api-go.",
   "summary": "A flaw was found in sources-api-go. An authenticated remote user can exploit a SQL injection vulnerability by injecting arbitrary SQL expressions through query parameter filtering. This can lead to unauthorized information disclosure of internal database fields, arbitrary PostgreSQL function execution, and denial of service.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -40,15 +40,21 @@
   "publishedAt": "2026-12-09T20:25:06.187Z",
   "updatedAt": "2026-12-18T17:20:46.730Z",
   "firstSeenAt": "2026-12-10T11:02:15.863Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "はapi-go.comのソースから発見された。",
+  "summaryJa": "はapi-go.comのソースから発見された。。は語認証されたリモートユーザは、クエリパラメータフィルタリングを通じてHgJrary SQL式を注入することで、SQLインジェクション脆弱性を利用できる。これにより、内部データベースフィールドの不正な情報の開示、Hgbitrary PostgreSQL関数の実行、およびサービスの拒否につながる可能性があります。。"
 }
 ---
 
-# A flaw was found in sources\-api\-go\.
+# はapi\-go\.comのソースから発見された。
 
 - **ID**: CVE\-2026\-19496
 - **危険度**: High（重要） (CVSS 8.8)
 - **公開**: 2026-12-09
+
+## 概要（機械翻訳）
+
+はapi\-go\.comのソースから発見された。。は語認証されたリモートユーザは、クエリパラメータフィルタリングを通じてHgJrary SQL式を注入することで、SQLインジェクション脆弱性を利用できる。これにより、内部データベースフィールドの不正な情報の開示、Hgbitrary PostgreSQL関数の実行、およびサービスの拒否につながる可能性があります。。
 
 ## 原文
 

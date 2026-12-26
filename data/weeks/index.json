@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:13:39.626Z",
+  "updatedAt": "2026-12-26T02:55:59.068Z",
   "weeks": [
     {
       "week": "2026-W45",
@@ -45,16 +45,16 @@
     },
     {
       "week": "2026-W51",
-      "count": 2172,
+      "count": 2173,
       "critical": 471,
-      "high": 1679,
+      "high": 1680,
       "kev": 34
     },
     {
       "week": "2026-W52",
-      "count": 1362,
-      "critical": 257,
-      "high": 1064,
+      "count": 1470,
+      "critical": 270,
+      "high": 1159,
       "kev": 4
     }
   ]
