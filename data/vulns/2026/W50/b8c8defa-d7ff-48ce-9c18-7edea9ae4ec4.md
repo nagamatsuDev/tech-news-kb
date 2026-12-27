@@ -6,7 +6,7 @@
   ],
   "title": "Horde IMP before 7.2.2 contains a cross-site request forgery vulnerability in IMP_Basic_Search::_init() that allows remote attackers to r...",
   "summary": "Horde IMP before 7.2.2 contains a cross-site request forgery vulnerability in IMP_Basic_Search::_init() that allows remote attackers to run and save mailbox searches by sending GET requests with the criteria_form parameter lacking session token validation. Attackers can lure logged-in users to a link that saves persistent filters or virtual folders and injects CR LF sequences into IMAP commands to delete messages or grant mailbox access via SETACL.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -64,15 +64,21 @@
   "publishedAt": "2026-12-09T07:22:47.377Z",
   "updatedAt": "2026-12-11T21:17:16.960Z",
   "firstSeenAt": "2026-12-10T11:02:15.863Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "7.2.2以前のHorde IMPには、リモートアタッカーが.NET Coreを実行することを可能にするIMP_Basic_Search::_init()のクロスサイト要求の偽造性が含まれている。",
+  "summaryJa": "7.2.2以前のHorde IMPには、リモート攻撃者がセッショントークンの検証を欠いたcriteria_formパラメータでGETリクエストを送信してメールボックス検索を実行および保存できる、IMP_Basic_Search::_init()でのクロスサイトリクエストの脆弱性が含まれている。攻撃者はログインしたユーザーを永続フィルタや仮想フォルダに保存するリンクに誘い、CR LFシーケンスをIMAPコマンドに注入してメッセージを削除したり、SETACL経由でメールボックスへのアクセスを許可したりすることができる。は、...。は.."
 }
 ---
 
-# Horde IMP before 7\.2\.2 contains a cross\-site request forgery vulnerability in IMP\_Basic\_Search\:\:\_init\(\) that allows remote attackers to r\.\.\.
+# 7\.2\.2以前のHorde IMPには、リモートアタッカーが\.NET Coreを実行することを可能にするIMP\_Basic\_Search\:\:\_init\(\)のクロスサイト要求の偽造性が含まれている。
 
 - **ID**: CVE\-2026\-147843
 - **危険度**: High（重要） (CVSS 8.8)
 - **公開**: 2026-12-09
+
+## 概要（機械翻訳）
+
+7\.2\.2以前のHorde IMPには、リモート攻撃者がセッショントークンの検証を欠いたcriteria\_formパラメータでGETリクエストを送信してメールボックス検索を実行および保存できる、IMP\_Basic\_Search\:\:\_init\(\)でのクロスサイトリクエストの脆弱性が含まれている。攻撃者はログインしたユーザーを永続フィルタや仮想フォルダに保存するリンクに誘い、CR LFシーケンスをIMAPコマンドに注入してメッセージを削除したり、SETACL経由でメールボックスへのアクセスを許可したりすることができる。は、\.\.\.。は\.\.
 
 ## 原文
 

@@ -6,7 +6,7 @@
   ],
   "title": "Buffer overflow in DevTools in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to execute ar...",
   "summary": "Buffer overflow in DevTools in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -36,15 +36,21 @@
   "publishedAt": "2026-12-09T07:22:53.450Z",
   "updatedAt": "2026-12-11T14:59:43.847Z",
   "firstSeenAt": "2026-12-10T11:02:15.863Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "Google ChromeのDevToolsで、159.0.8154.58以前のバッファオーバーフローにより、リモートアタッカーはソーシャルエンジニアリングを活用してZ.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0..",
+  "summaryJa": "Google ChromeのDevToolsでは、159.0.8154.58以前のバッファオーバーフローにより、リモートアタッカーは、グラフ化されたHTMLページを介してサンドボックス内でZjsaryコードを実行することができる。(クロムのセキュリティに関する重大性 : メディア)はににしにしに"
 }
 ---
 
-# Buffer overflow in DevTools in Google Chrome prior to 159\.0\.8154\.58 allowed a remote attacker leveraging social engineering to execute ar\.\.\.
+# Google ChromeのDevToolsで、159\.0\.8154\.58以前のバッファオーバーフローにより、リモートアタッカーはソーシャルエンジニアリングを活用してZ\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.0\.\.
 
 - **ID**: CVE\-2026\-147879
 - **危険度**: High（重要） (CVSS 8.8)
 - **公開**: 2026-12-09
+
+## 概要（機械翻訳）
+
+Google ChromeのDevToolsでは、159\.0\.8154\.58以前のバッファオーバーフローにより、リモートアタッカーは、グラフ化されたHTMLページを介してサンドボックス内でZjsaryコードを実行することができる。\(クロムのセキュリティに関する重大性 \: メディア\)はににしにしに
 
 ## 原文
 
