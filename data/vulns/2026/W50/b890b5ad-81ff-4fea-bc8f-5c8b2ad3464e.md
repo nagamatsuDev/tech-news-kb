@@ -6,7 +6,7 @@
   ],
   "title": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
   "summary": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -36,11 +36,12 @@
   "publishedAt": "2026-12-08T18:23:12.590Z",
   "updatedAt": "2026-12-16T17:36:33.470Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "Microsoft Office SharePointの信頼できないデータのデシリアライズにより、承認された攻撃者はネットワーク上でコードを実行することができる。"
 }
 ---
 
-# Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network\.
+# Microsoft Office SharePointの信頼できないデータのデシリアライズにより、承認された攻撃者はネットワーク上でコードを実行することができる。
 
 - **ID**: CVE\-2026\-141571
 - **危険度**: High（重要） (CVSS 8.8)

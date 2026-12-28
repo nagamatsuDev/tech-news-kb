@@ -6,7 +6,7 @@
   ],
   "title": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
   "summary": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -39,11 +39,12 @@
   "publishedAt": "2026-12-08T18:21:58.150Z",
   "updatedAt": "2026-12-17T15:42:50.950Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "Microsoft Office Excelで初期化されていないリソースを使用することで、無許可の攻撃者がネットワーク上でコードを実行することができる。"
 }
 ---
 
-# Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to execute code over a network\.
+# Microsoft Office Excelで初期化されていないリソースを使用することで、無許可の攻撃者がネットワーク上でコードを実行することができる。
 
 - **ID**: CVE\-2026\-130314
 - **危険度**: High（重要） (CVSS 8.8)

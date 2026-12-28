@@ -6,7 +6,7 @@
   ],
   "title": "Integer overflow or wraparound in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
   "summary": "Integer overflow or wraparound in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -38,11 +38,12 @@
   "publishedAt": "2026-12-08T18:24:01.567Z",
   "updatedAt": "2026-12-17T21:23:41.430Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "リモートデスクトップクライアントで整数オーバーフローまたはラップアラウンドを使用すると、不正な攻撃者がネットワーク上でコードを実行できます。"
 }
 ---
 
-# Integer overflow or wraparound in Remote Desktop Client allows an unauthorized attacker to execute code over a network\.
+# リモートデスクトップクライアントで整数オーバーフローまたはラップアラウンドを使用すると、不正な攻撃者がネットワーク上でコードを実行できます。
 
 - **ID**: CVE\-2026\-145335
 - **危険度**: High（重要） (CVSS 8.8)
