@@ -11,11 +11,20 @@
   "cvssScore": 7.4,
   "cvssVector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "os": [
-    "macOS",
-    "iOS"
+    "Network/Firmware",
+    "iOS",
+    "macOS"
   ],
   "languages": [],
-  "products": [],
+  "products": [
+    "apple homeview software",
+    "apple ipados",
+    "apple iphone os",
+    "apple macos",
+    "apple tvos",
+    "apple visionos",
+    "apple watchos"
+  ],
   "packages": [],
   "sources": [
     "nvd"
@@ -47,7 +56,7 @@
     }
   ],
   "publishedAt": "2026-12-14T22:18:53.703Z",
-  "updatedAt": "2026-12-17T00:18:39.450Z",
+  "updatedAt": "2026-12-28T16:32:14.577Z",
   "firstSeenAt": "2026-12-15T16:24:02.368Z",
   "week": "2026-W51"
 }
@@ -57,7 +66,7 @@
 
 - **ID**: CVE\-2026\-145396
 - **危険度**: High（重要） (CVSS 7.4)
-- **OS**: macOS, iOS
+- **OS**: Network/Firmware, iOS, macOS
 - **公開**: 2026-12-14
 
 ## 原文

@@ -6,7 +6,7 @@
   ],
   "title": "Incorrect authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
   "summary": "Incorrect authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -36,11 +36,12 @@
   "publishedAt": "2026-12-08T18:21:39.800Z",
   "updatedAt": "2026-12-15T13:10:43.867Z",
   "firstSeenAt": "2026-12-09T07:27:42.795Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "Microsoft Office SharePointで不正な承認を行うことで、承認された攻撃者はネットワーク上でプライバシを昇格させる。"
 }
 ---
 
-# Incorrect authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network\.
+# Microsoft Office SharePointで不正な承認を行うことで、承認された攻撃者はネットワーク上でプライバシを昇格させる。
 
 - **ID**: CVE\-2026\-130195
 - **危険度**: High（重要） (CVSS 8.8)
