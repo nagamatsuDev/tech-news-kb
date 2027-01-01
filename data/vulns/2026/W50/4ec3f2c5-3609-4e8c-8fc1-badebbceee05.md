@@ -6,7 +6,7 @@
   ],
   "title": "Incorrect boundary conditions in the Layout component.",
   "summary": "Incorrect boundary conditions in the Layout component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
@@ -58,11 +58,12 @@
   "publishedAt": "2026-12-08T14:19:01.083Z",
   "updatedAt": "2026-12-15T20:20:59.933Z",
   "firstSeenAt": "2026-12-16T10:03:51.754Z",
-  "week": "2026-W50"
+  "week": "2026-W50",
+  "titleJa": "Layoutコンポーネントの誤った境界条件。"
 }
 ---
 
-# Incorrect boundary conditions in the Layout component\.
+# Layoutコンポーネントの誤った境界条件。
 
 - **ID**: CVE\-2026\-147052
 - **危険度**: High（重要） (CVSS 8.8)
