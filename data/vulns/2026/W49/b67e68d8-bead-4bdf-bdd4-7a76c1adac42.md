@@ -6,7 +6,7 @@
   ],
   "title": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
   "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
-  "translation": "none",
+  "translation": "machine",
   "severity": "high",
   "cvssScore": 8.8,
   "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -36,11 +36,12 @@
   "publishedAt": "2026-12-04T00:19:10.760Z",
   "updatedAt": "2026-12-15T20:18:11.260Z",
   "firstSeenAt": "2026-12-04T11:25:46.745Z",
-  "week": "2026-W49"
+  "week": "2026-W49",
+  "titleJa": "Microsoft Copilotのサーバーサイド要求偽造は、承認された攻撃者がネットワーク上でプライバシを昇格させることを可能にする。"
 }
 ---
 
-# Server\-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network\.
+# Microsoft Copilotのサーバーサイド要求偽造は、承認された攻撃者がネットワーク上でプライバシを昇格させることを可能にする。
 
 - **ID**: CVE\-2026\-118743
 - **危険度**: High（重要） (CVSS 8.8)
